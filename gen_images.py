@@ -78,20 +78,23 @@ def main():
     prompts = json.load(open("prompts.json"))
     note_ids = [str(i["note_id"]) for i in json.load(open("idioms.json")) if prompts.get(str(i["note_id"]))]
     os.makedirs("images", exist_ok=True)
+    start = time.time()
     try:
         for n, note_id in enumerate(note_ids, 1):
             path = f"images/{note_id}.png"
             if os.path.exists(path):
                 continue
+            step = time.time()
             png = retry(render, prompts[note_id], int(note_id) % 2**32)
             with open(path + ".tmp", "wb") as f:
                 f.write(png)
             os.replace(path + ".tmp", path)
-            print(f"{n}/{len(note_ids)} {path}", flush=True)
+            print(f"{n}/{len(note_ids)} {path} ({time.time() - step:.0f}s)", flush=True)
             done += 1
             if done == limit:
                 break
     finally:
+        print(f"{done} done in {time.time() - start:.0f}s", flush=True)
         try:
             comfy("/free", {"unload_models": True, "free_memory": True})
         except OSError:

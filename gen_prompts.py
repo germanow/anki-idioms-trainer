@@ -57,20 +57,23 @@ def main():
     done = 0
     idioms = json.load(open("idioms.json"))
     prompts = json.load(open("prompts.json")) if os.path.exists("prompts.json") else {}
+    start = time.time()
     try:
         for n, idiom in enumerate(idioms, 1):
             key = str(idiom["note_id"])
             if prompts.get(key):
                 continue
+            step = time.time()
             prompts[key] = retry(scene, idiom)
             with open("prompts.json.tmp", "w") as f:
                 json.dump(prompts, f, ensure_ascii=False, indent=2)
             os.replace("prompts.json.tmp", "prompts.json")
-            print(f"{n}/{len(idioms)} {idiom['phrase']}", flush=True)
+            print(f"{n}/{len(idioms)} {idiom['phrase']} ({time.time() - step:.0f}s)", flush=True)
             done += 1
             if done == limit:
                 break
     finally:
+        print(f"{done} done in {time.time() - start:.0f}s", flush=True)
         try:
             ollama("/api/generate", {"model": MODEL, "keep_alive": 0})
         except OSError:
