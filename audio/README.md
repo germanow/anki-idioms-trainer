@@ -12,7 +12,7 @@ Kokoro runs inside `gen_audio.py`: the model loads when the script starts and is
 ```
 cd audio
 brew install uv ffmpeg
-uv venv -p 3.12 .venv && VIRTUAL_ENV=.venv uv pip install kokoro soundfile pip
+uv venv -p 3.12 .venv && VIRTUAL_ENV=.venv uv pip install kokoro pip
 ```
 
 Kokoro needs Python ≤ 3.13; the model (~330 MB) downloads to `~/.cache/huggingface/` on first run.

@@ -7,46 +7,27 @@ each card template if missing; Anki autoplays the clips on reveal. Back up the c
 """
 
 import argparse
-import base64
 import json
 import os
 import sys
 
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, "..")
-from random_idiom import anki  # noqa: E402
+from anki_attach import attach, store  # noqa: E402
+
+
+def sounds(note_id):
+    for kind in ("phrase", "example"):
+        store(f"idiom_{note_id}_{kind}.mp3", f"clips/{note_id}_{kind}.mp3")
+    return f"[sound:idiom_{note_id}_phrase.mp3][sound:idiom_{note_id}_example.mp3]"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("-n", "--count", type=int, help="stop after attaching this many notes")
     limit = parser.parse_args().count
-    os.makedirs("data", exist_ok=True)
-    attached = set(json.load(open("data/attached.json"))) if os.path.exists("data/attached.json") else set()
     order = [str(i["note_id"]) for i in json.load(open("../idioms.json"))]
-    todo = [n for n in order if n not in attached and os.path.exists(f"clips/{n}_example.mp3")][:limit]
-    if not todo:
-        return print("Nothing new to attach.")
-    note = anki("notesInfo", notes=[int(todo[0])])[0]
-    model = note["modelName"]
-    if "Audio" not in note["fields"]:
-        anki("modelFieldAdd", modelName=model, fieldName="Audio", index=len(note["fields"]))
-    templates = anki("modelTemplates", modelName=model)
-    backs = {name: {"Back": t["Back"] + "<br>{{Audio}}"} for name, t in templates.items()
-             if "{{Audio}}" not in t["Back"]}
-    if backs:
-        anki("updateModelTemplates", model={"name": model, "templates": backs})
-    for n, note_id in enumerate(todo, 1):
-        sounds = ""
-        for kind in ("phrase", "example"):
-            name = f"idiom_{note_id}_{kind}.mp3"
-            with open(f"clips/{note_id}_{kind}.mp3", "rb") as f:
-                anki("storeMediaFile", filename=name, data=base64.b64encode(f.read()).decode())
-            sounds += f"[sound:{name}]"
-        anki("updateNoteFields", note={"id": int(note_id), "fields": {"Audio": sounds}})
-        attached.add(note_id)
-        with open("data/attached.json", "w") as f:
-            json.dump(sorted(attached), f, indent=0)
-        print(f"{n}/{len(todo)} {note_id}", flush=True)
+    attach("Audio", [n for n in order if os.path.exists(f"clips/{n}_example.mp3")], sounds, limit)
 
 
 if __name__ == "__main__":

@@ -10,6 +10,7 @@ import argparse
 import html
 import json
 import os
+import re
 import subprocess
 import time
 
@@ -17,6 +18,35 @@ import numpy as np
 from kokoro import KPipeline
 
 VOICE = "af_heart"
+SMALL = {"a", "an", "the", "to", "of", "in", "on", "as"}
+FIXED = {  # phrases the rules below get wrong
+    "neck and neck / a two horse race": "neck and neck",
+    "get a second bite / two bites at the cherry": "get a second bite at the cherry",
+    "as strong as a horse / an ox / a lion": "as strong as a horse",
+    "lay something on thick / with a trowel": "lay something on thick",
+    "fall between / slip through the cracks": "fall between the cracks",
+    "kick off smth / kick-start something": "kick off something",
+    "yellow-bellied / yellow belly": "yellow-bellied",
+    "the old school tie / oldboy network": "the old school tie",
+    "lie your way in / out of something": "lie your way into something",
+    "done up / dressed up like a dog’s dinner": "done up like a dog’s dinner",
+    "wind up / wound up": "wind up",
+    "go / be put through the mill": "be put through the mill",
+    "Left (s/o) to twist in the wind": "left someone to twist in the wind",
+}
+
+
+def spoken(phrase):
+    """Speak only the first of 'a / b' alternatives and drop (notes)."""
+    if phrase in FIXED:
+        return FIXED[phrase]
+    p = re.sub(r"\bs/o\b|\bsmn/smth\b", "someone", phrase)
+    p = re.sub(r"\(([^)]*/[^)]*)\)", lambda m: re.split(r"\s*/\s*", m[1])[0], p)
+    p = re.sub(r"\s*\([^)]*\)\s*", " ", p).strip()
+    left, _, right = p.partition(" / ")
+    if len(left.split()) > 1 and set(left.split()) & set(right.split()) - SMALL:
+        return left  # whole-phrase alternatives: "bite the dust / hit the dust"
+    return re.sub(r"(\s?/\s?\S+)+", "", p)  # one-word swaps: "hold / take the reins"
 
 
 def speak(pipeline, text, path):
@@ -39,6 +69,7 @@ def gallery(idioms):
 
 
 def main():
+    os.chdir(os.path.dirname(os.path.abspath(__file__)))
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("-n", "--count", type=int, help="stop after this many new notes")
     limit = parser.parse_args().count
@@ -49,16 +80,16 @@ def main():
     start = time.time()
     try:
         for n, idiom in enumerate(idioms, 1):
+            if done == limit:
+                break
             base = f"clips/{idiom['note_id']}"
             if os.path.exists(f"{base}_example.mp3"):
                 continue
             step = time.time()
-            speak(pipeline, idiom["phrase"], f"{base}_phrase.mp3")
+            speak(pipeline, spoken(idiom["phrase"]), f"{base}_phrase.mp3")
             speak(pipeline, idiom["example"], f"{base}_example.mp3")
             print(f"{n}/{len(idioms)} {base} ({time.time() - step:.1f}s)", flush=True)
             done += 1
-            if done == limit:
-                break
     finally:
         print(f"{done} done in {time.time() - start:.0f}s", flush=True)
         gallery(idioms)

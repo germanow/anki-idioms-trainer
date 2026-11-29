@@ -71,6 +71,7 @@ def retry(fn, *args, attempts=10, wait=60):
 
 
 def main():
+    os.chdir(os.path.dirname(os.path.abspath(__file__)))
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("-n", "--count", type=int, help="stop after this many new images")
     limit = parser.parse_args().count
@@ -81,6 +82,8 @@ def main():
     start = time.time()
     try:
         for n, note_id in enumerate(note_ids, 1):
+            if done == limit:
+                break
             path = f"images/{note_id}.png"
             if os.path.exists(path):
                 continue
@@ -91,8 +94,6 @@ def main():
             os.replace(path + ".tmp", path)
             print(f"{n}/{len(note_ids)} {path} ({time.time() - step:.0f}s)", flush=True)
             done += 1
-            if done == limit:
-                break
     finally:
         print(f"{done} done in {time.time() - start:.0f}s", flush=True)
         try:

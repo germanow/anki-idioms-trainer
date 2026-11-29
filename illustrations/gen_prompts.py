@@ -51,6 +51,7 @@ def retry(fn, *args, attempts=10, wait=60):
 
 
 def main():
+    os.chdir(os.path.dirname(os.path.abspath(__file__)))
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("-n", "--count", type=int, help="stop after this many new prompts")
     limit = parser.parse_args().count
@@ -60,6 +61,8 @@ def main():
     start = time.time()
     try:
         for n, idiom in enumerate(idioms, 1):
+            if done == limit:
+                break
             key = str(idiom["note_id"])
             if prompts.get(key):
                 continue
@@ -70,8 +73,6 @@ def main():
             os.replace("data/prompts.json.tmp", "data/prompts.json")
             print(f"{n}/{len(idioms)} {idiom['phrase']} ({time.time() - step:.0f}s)", flush=True)
             done += 1
-            if done == limit:
-                break
     finally:
         print(f"{done} done in {time.time() - start:.0f}s", flush=True)
         try:

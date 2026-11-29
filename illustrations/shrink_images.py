@@ -11,6 +11,7 @@ import time
 
 
 def main():
+    os.chdir(os.path.dirname(os.path.abspath(__file__)))
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("-n", "--count", type=int, help="stop after converting this many images")
     limit = parser.parse_args().count
