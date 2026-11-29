@@ -10,8 +10,10 @@ import argparse
 import base64
 import json
 import os
+import sys
 
-from random_idiom import anki
+sys.path.insert(0, "..")
+from random_idiom import anki  # noqa: E402
 
 
 def main():
