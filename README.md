@@ -46,3 +46,4 @@ the top of that script.
 
 To add cartoon images to the cards (export, prompts, images, shrink, attach to Anki), see
 [illustrations/README.md](illustrations/README.md).
+To add spoken phrase and example audio, see [audio/README.md](audio/README.md).
