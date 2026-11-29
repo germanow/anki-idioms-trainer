@@ -59,8 +59,8 @@ Order: not-yet-learned (new) cards first, then learned. Suspended cards are skip
 3. **Shrink**: convert each image to a 512 px JPEG (~100 KB instead of ~1.5 MB, ~400 MB for the
    whole deck instead of ~5.5 GB), skipping ones already converted.
 4. **Attach**: upload each shrunk image to Anki with AnkiConnect `storeMediaFile` and set an `Image`
-   field (`<img src="…">`) on the note, skipping notes that already have one. Add the field to
-   the note type and card template first, and back up the collection.
+   field (`<img src="…">`) on the note, skipping notes that already have one; the script adds the field
+   and template line if missing. Back up the collection first.
 
 Each saved record is keyed by note ID, so the steps line up even if the deck changes.
 
@@ -69,15 +69,16 @@ has produced so far, so they can be run in any mix, e.g. 100 prompts, 50 images,
 
 | Step | Script | Reads | Writes |
 |---|---|---|---|
-| 0 | `export_idioms.py` | Anki | `idioms.json` |
-| 1 | `gen_prompts.py` | `idioms.json` | `prompts.json` (`{note_id: scene}`) |
-| 2 | `gen_images.py` | `prompts.json` | `images/<note_id>.png` |
+| 0 | `../export_idioms.py` | Anki | `../idioms.json` |
+| 1 | `gen_prompts.py` | `../idioms.json` | `data/prompts.json` (`{note_id: scene}`) |
+| 2 | `gen_images.py` | `data/prompts.json` | `images/<note_id>.png` |
 | 3 | `shrink_images.py` | `images/` | `small/<note_id>.jpg` (512 px JPEG, ~100 KB) |
-| 4 | `attach_images.py` | `small/` | Anki `Image` field, `attached.json` (attached note IDs) |
+| 4 | `attach_images.py` | `small/` | Anki `Image` field, `data/attached.json` (attached note IDs) |
 
 ## Running
 
 ```
+cd illustrations
 ./gen_prompts.py      # laptop on, Ollama running; ~2 h for all
 ./gen_images.py       # laptop on, ComfyUI running; ~3 h for all
 ./shrink_images.py    # macOS sips; images ~1.5 MB → ~100 KB
@@ -90,6 +91,6 @@ has produced so far, so they can be run in any mix, e.g. 100 prompts, 50 images,
 - `gen_images.py` reads `prompts.json` once at start; rerun it to pick up prompts added later.
   Run prompts and images one after the other, not together: they share 12 GB of VRAM.
 - For long runs: `nohup ./gen_prompts.py > prompts.log 2>&1 &`.
-- Rerun `./export_idioms.py` (Anki open) only when the deck changes.
-- Before the first attach: back up the collection, add an `Image` field to the note type and
-  `{{Image}}` to the card template.
+- Rerun `../export_idioms.py` (Anki open) only when the deck changes.
+- Before the first attach, back up the collection in Anki (File → Create Backup).
+  `attach_images.py` adds the `Image` field and puts `{{Image}}` on the back of the card template itself.

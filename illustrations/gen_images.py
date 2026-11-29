@@ -75,8 +75,8 @@ def main():
     parser.add_argument("-n", "--count", type=int, help="stop after this many new images")
     limit = parser.parse_args().count
     done = 0
-    prompts = json.load(open("prompts.json"))
-    note_ids = [str(i["note_id"]) for i in json.load(open("idioms.json")) if prompts.get(str(i["note_id"]))]
+    prompts = json.load(open("data/prompts.json"))
+    note_ids = [str(i["note_id"]) for i in json.load(open("../idioms.json")) if prompts.get(str(i["note_id"]))]
     os.makedirs("images", exist_ok=True)
     start = time.time()
     try:

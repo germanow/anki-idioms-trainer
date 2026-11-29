@@ -9,5 +9,5 @@ venv/
 
 # macOS
 .DS_Store
-images/
-small/
+illustrations/images/
+illustrations/small/
