@@ -9,13 +9,19 @@ Also rewrites gallery.html with every clip made so far.
 import argparse
 import html
 import json
+import logging
 import os
 import re
 import subprocess
 import time
+import warnings
 
-import numpy as np
-from kokoro import KPipeline
+warnings.filterwarnings("ignore")  # harmless torch/Kokoro deprecation noise
+os.environ["HF_HUB_VERBOSITY"] = "error"
+logging.getLogger("torch.distributed.elastic.multiprocessing.redirects").setLevel(logging.ERROR)
+
+import numpy as np  # noqa: E402
+from kokoro import KPipeline  # noqa: E402
 
 VOICE = "af_heart"
 SMALL = {"a", "an", "the", "to", "of", "in", "on", "as"}
