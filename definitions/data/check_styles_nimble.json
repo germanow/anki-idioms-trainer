@@ -1,0 +1,842 @@
+[
+ {
+  "phrase": "shoo-in",
+  "new": "a person who is certain to win a competition or an election",
+  "label": "clearer",
+  "wrong": 0.0056527261759417,
+  "contradicts": 0.003617118172062652,
+  "added": 0.026680514621238428
+ },
+ {
+  "phrase": "shoo-in",
+  "new": "a person certain to win a competition or election",
+  "label": "both",
+  "wrong": 0.006168153023512593,
+  "contradicts": 0.003635663720229708,
+  "added": 0.03166370861767043
+ },
+ {
+  "phrase": "hold out an olive branch",
+  "new": "to make an offer of peace or an attempt to end a disagreement",
+  "label": "clearer",
+  "wrong": 0.00916284498670663,
+  "contradicts": 0.006828610026349578,
+  "added": 0.061650729345348626
+ },
+ {
+  "phrase": "hold out an olive branch",
+  "new": "to offer peace or an attempt to end a disagreement",
+  "label": "both",
+  "wrong": 0.009244609642093496,
+  "contradicts": 0.007201713700550171,
+  "added": 0.07205887653452346
+ },
+ {
+  "phrase": "pop one’s cork",
+  "new": "to lose control of your emotions or become extremely angry or excited",
+  "label": "clearer",
+  "wrong": 0.16440481037145047,
+  "contradicts": 0.06851496987390486,
+  "added": 0.462749962874848
+ },
+ {
+  "phrase": "pop one’s cork",
+  "new": "to lose one's temper or become extremely angry",
+  "label": "both",
+  "wrong": 0.9334060364207243,
+  "contradicts": 0.8462087190973714,
+  "added": 0.9462856383863391
+ },
+ {
+  "phrase": "reap the harvest",
+  "new": "to get good or bad results from your past actions or hard work",
+  "label": "clearer",
+  "wrong": 0.013079497695771524,
+  "contradicts": 0.010028538005773273,
+  "added": 0.17717099236248082
+ },
+ {
+  "phrase": "reap the harvest",
+  "new": "to experience the results of your past actions",
+  "label": "both",
+  "wrong": 0.013009268733359735,
+  "contradicts": 0.0071280940810964435,
+  "added": 0.0707087186850958
+ },
+ {
+  "phrase": "the writing is on the wall",
+  "new": "clear signs that something bad is going to happen or that a situation is about to end",
+  "label": "clearer",
+  "wrong": 0.02834932007185631,
+  "contradicts": 0.021568229283683526,
+  "added": 0.22538797649052936
+ },
+ {
+  "phrase": "the writing is on the wall",
+  "new": "signs that something bad is about to happen",
+  "label": "both",
+  "wrong": 0.04105208030679891,
+  "contradicts": 0.03223359985381034,
+  "added": 0.24026590874636458
+ },
+ {
+  "phrase": "go to great lengths / pains",
+  "new": "to make an extreme effort or do everything possible to achieve something",
+  "label": "clearer",
+  "wrong": 0.00864273970058458,
+  "contradicts": 0.00654575478229448,
+  "added": 0.07165917988514516
+ },
+ {
+  "phrase": "go to great lengths / pains",
+  "new": "to do everything possible to achieve something",
+  "label": "both",
+  "wrong": 0.006475188436214296,
+  "contradicts": 0.004614423067780672,
+  "added": 0.03313898345636522
+ },
+ {
+  "phrase": "something nasty in the woodshed",
+  "new": "a shocking, unpleasant, or traumatic secret or experience that someone is hiding",
+  "label": "clearer",
+  "wrong": 0.01662037089493619,
+  "contradicts": 0.009465233541655701,
+  "added": 0.07503397301262571
+ },
+ {
+  "phrase": "something nasty in the woodshed",
+  "new": "a shocking or distasteful secret from someone's past",
+  "label": "both",
+  "wrong": 0.01767921031575566,
+  "contradicts": 0.01128356189249151,
+  "added": 0.08938269736419394
+ },
+ {
+  "phrase": "raise Cain",
+  "new": "to cause a lot of trouble, noise, or a strong public protest",
+  "label": "clearer",
+  "wrong": 0.033224158222396646,
+  "contradicts": 0.0165200092708235,
+  "added": 0.5714433980487714
+ },
+ {
+  "phrase": "raise Cain",
+  "new": "to cause trouble or an uproar",
+  "label": "both",
+  "wrong": 0.002477096456605104,
+  "contradicts": 0.0030829461435341655,
+  "added": 0.013198156528929321
+ },
+ {
+  "phrase": "keep body and soul together",
+  "new": "to manage to survive or have enough money to afford basic necessities like food",
+  "label": "clearer",
+  "wrong": 0.023742996007847336,
+  "contradicts": 0.01407640666133659,
+  "added": 0.4951383215572921
+ },
+ {
+  "phrase": "keep body and soul together",
+  "new": "to manage to survive, especially with very little money",
+  "label": "both",
+  "wrong": 0.03803509253268273,
+  "contradicts": 0.029300890483550206,
+  "added": 0.47852312604793157
+ },
+ {
+  "phrase": "after someone’s blood",
+  "new": "to want to catch, punish, or harm someone very strongly",
+  "label": "clearer",
+  "wrong": 0.024697988131993028,
+  "contradicts": 0.01964736068753951,
+  "added": 0.5689678617182707
+ },
+ {
+  "phrase": "after someone’s blood",
+  "new": "seeking to punish or harm someone",
+  "label": "both",
+  "wrong": 0.008866794745963873,
+  "contradicts": 0.005448388471881029,
+  "added": 0.03735520380963417
+ },
+ {
+  "phrase": "shoot straight",
+  "new": "to speak or behave in an honest and direct way",
+  "label": "clearer",
+  "wrong": 0.01273610762779262,
+  "contradicts": 0.008876605957648921,
+  "added": 0.20488201861660896
+ },
+ {
+  "phrase": "shoot straight",
+  "new": "to be honest and direct",
+  "label": "both",
+  "wrong": 0.015189334118346297,
+  "contradicts": 0.010381590722718947,
+  "added": 0.4251040544311174
+ },
+ {
+  "phrase": "crowning glory",
+  "new": "the most impressive, beautiful, or successful part of something",
+  "label": "clearer",
+  "wrong": 0.015945970014786044,
+  "contradicts": 0.011899537745719987,
+  "added": 0.15927997431828778
+ },
+ {
+  "phrase": "crowning glory",
+  "new": "the greatest or most beautiful feature",
+  "label": "both",
+  "wrong": 0.01763517585804149,
+  "contradicts": 0.010632749007342176,
+  "added": 0.15357247707917002
+ },
+ {
+  "phrase": "it’s all gone Pete Tong",
+  "new": "everything has gone wrong or a situation has become a complete disaster",
+  "label": "clearer",
+  "wrong": 0.04423917637587743,
+  "contradicts": 0.038825035034194,
+  "added": 0.3644532205404192
+ },
+ {
+  "phrase": "it’s all gone Pete Tong",
+  "new": "everything has gone wrong",
+  "label": "both",
+  "wrong": 0.041689215653144145,
+  "contradicts": 0.032344093595872106,
+  "added": 0.1892639937354661
+ },
+ {
+  "phrase": "pep talk",
+  "new": "a short speech intended to encourage someone and make them feel more confident",
+  "label": "clearer",
+  "wrong": 0.06203083739997589,
+  "contradicts": 0.03175524284332065,
+  "added": 0.5239099151664733
+ },
+ {
+  "phrase": "pep talk",
+  "new": "a speech intended to encourage or motivate someone",
+  "label": "both",
+  "wrong": 0.011487598041481232,
+  "contradicts": 0.00922701680320085,
+  "added": 0.18160313100355285
+ },
+ {
+  "phrase": "catch napping",
+  "new": "to be caught unprepared or by surprise when you should have been alert or ready",
+  "label": "clearer",
+  "wrong": 0.16207518532419524,
+  "contradicts": 0.05680705375467441,
+  "added": 0.6395799881048501
+ },
+ {
+  "phrase": "catch napping",
+  "new": "to surprise someone by finding them unprepared",
+  "label": "both",
+  "wrong": 0.5130471168353955,
+  "contradicts": 0.22730514495273668,
+  "added": 0.6566531101913189
+ },
+ {
+  "phrase": "give hell",
+  "new": "to scold, criticize, or punish someone very harshly",
+  "label": "clearer",
+  "wrong": 0.02985982865820908,
+  "contradicts": 0.016653197731177405,
+  "added": 0.6085522604280782
+ },
+ {
+  "phrase": "give hell",
+  "new": "to scold someone severely",
+  "label": "both",
+  "wrong": 0.012338168861774862,
+  "contradicts": 0.009102211402018199,
+  "added": 0.5801392821715462
+ },
+ {
+  "phrase": "asleep at the switch",
+  "new": "failing to pay attention to a duty or missing an important opportunity because of a lack of focus",
+  "label": "clearer",
+  "wrong": 0.035661361520425275,
+  "contradicts": 0.019565711669434067,
+  "added": 0.25272753560787237
+ },
+ {
+  "phrase": "asleep at the switch",
+  "new": "failing to attend to a responsibility or duty",
+  "label": "both",
+  "wrong": 0.49775888036500765,
+  "contradicts": 0.36045518681217076,
+  "added": 0.6431839795907593
+ },
+ {
+  "phrase": "on your tod",
+  "new": "alone, without anyone else present",
+  "label": "clearer",
+  "wrong": 0.02490641647400378,
+  "contradicts": 0.012154313058300462,
+  "added": 0.30233314647820003
+ },
+ {
+  "phrase": "on your tod",
+  "new": "alone",
+  "label": "both",
+  "wrong": 0.008505397881643418,
+  "contradicts": 0.006849623614734475,
+  "added": 0.05253467967753066
+ },
+ {
+  "phrase": "in this day and age",
+  "new": "in the present time, especially when compared to the past",
+  "label": "clearer",
+  "wrong": 0.030638562108916648,
+  "contradicts": 0.01681352864160123,
+  "added": 0.35978799857997595
+ },
+ {
+  "phrase": "in this day and age",
+  "new": "in modern times",
+  "label": "both",
+  "wrong": 0.008381055691083253,
+  "contradicts": 0.005508296983937612,
+  "added": 0.06387253823714965
+ },
+ {
+  "phrase": "run like the wind",
+  "new": "to move or run extremely fast",
+  "label": "clearer",
+  "wrong": 0.015448003274449838,
+  "contradicts": 0.008441906113406257,
+  "added": 0.23116984563129567
+ },
+ {
+  "phrase": "run like the wind",
+  "new": "very fast",
+  "label": "both",
+  "wrong": 0.015991466781257273,
+  "contradicts": 0.005258806447463613,
+  "added": 0.07011086200657345
+ },
+ {
+  "phrase": "send a shiver down your spine",
+  "new": "to cause a sudden feeling of intense emotion, such as fear, excitement, or awe",
+  "label": "clearer",
+  "wrong": 0.06779940722762523,
+  "contradicts": 0.03643767339033354,
+  "added": 0.3600661477377075
+ },
+ {
+  "phrase": "send a shiver down your spine",
+  "new": "to cause a sudden feeling of intense emotion, such as fear or excitement",
+  "label": "both",
+  "wrong": 0.048003147324371886,
+  "contradicts": 0.02448392461830604,
+  "added": 0.29635825101375984
+ },
+ {
+  "phrase": "dab hand at something",
+  "new": "to be very good at doing a particular activity or skill",
+  "label": "clearer",
+  "wrong": 0.004974550478298215,
+  "contradicts": 0.003961532543359781,
+  "added": 0.0696526540973567
+ },
+ {
+  "phrase": "dab hand at something",
+  "new": "very good at doing something",
+  "label": "both",
+  "wrong": 0.004495446816163507,
+  "contradicts": 0.003605457757138482,
+  "added": 0.032365830035829726
+ },
+ {
+  "phrase": "out of the frying pan into the fire",
+  "new": "moving from a difficult situation to one that is even worse",
+  "label": "clearer",
+  "wrong": 0.005908401992108351,
+  "contradicts": 0.005031088935160094,
+  "added": 0.02977794298066456
+ },
+ {
+  "phrase": "out of the frying pan into the fire",
+  "new": "moving from a bad situation to one that is even worse",
+  "label": "both",
+  "wrong": 0.0087239112621361,
+  "contradicts": 0.006085102419086497,
+  "added": 0.043261471448886396
+ },
+ {
+  "phrase": "two wrongs don’t make a right",
+  "new": "doing something bad to someone because they did something bad to you will not fix the situation",
+  "label": "clearer",
+  "wrong": 0.02039837485972959,
+  "contradicts": 0.016053894455427497,
+  "added": 0.21211565845272984
+ },
+ {
+  "phrase": "two wrongs don’t make a right",
+  "new": "doing something bad to someone who did something bad to you does not fix the situation",
+  "label": "both",
+  "wrong": 0.014620615476955588,
+  "contradicts": 0.012998350534618085,
+  "added": 0.12711368502697437
+ },
+ {
+  "phrase": "jump the shark",
+  "new": "to reach a point where something begins to decline in quality and popularity, often by using ridiculous or desperate ideas",
+  "label": "clearer",
+  "wrong": 0.06302622942241583,
+  "contradicts": 0.03451267061754551,
+  "added": 0.8774189484016504
+ },
+ {
+  "phrase": "jump the shark",
+  "new": "to reach a point where something begins to decline in quality or popularity",
+  "label": "both",
+  "wrong": 0.007727523168501921,
+  "contradicts": 0.00802417592080905,
+  "added": 0.04425062961411407
+ },
+ {
+  "phrase": "hedge your bets",
+  "new": "to protect yourself against loss by supporting several different possibilities at the same time",
+  "label": "clearer",
+  "wrong": 0.021518977064469286,
+  "contradicts": 0.01228512542245423,
+  "added": 0.1284693904320326
+ },
+ {
+  "phrase": "hedge your bets",
+  "new": "to take multiple actions to reduce the risk of failure",
+  "label": "both",
+  "wrong": 0.012192065474571289,
+  "contradicts": 0.008183790768744093,
+  "added": 0.07388215803049353
+ },
+ {
+  "phrase": "cast in concrete",
+  "new": "firmly or permanently established and not subject to change",
+  "label": "clearer",
+  "wrong": 0.008115291927372396,
+  "contradicts": 0.006271212907228273,
+  "added": 0.027217771185085102
+ },
+ {
+  "phrase": "cast in concrete",
+  "new": "permanently established and unchangeable",
+  "label": "both",
+  "wrong": 0.0030641625526311874,
+  "contradicts": 0.0022912180218880563,
+  "added": 0.011832847281558185
+ },
+ {
+  "phrase": "if you scratch my back, I’ll scratch yours",
+  "new": "an agreement to help each other by returning favors",
+  "label": "clearer",
+  "wrong": 0.024033322910067302,
+  "contradicts": 0.015121010746681316,
+  "added": 0.2186745907508957
+ },
+ {
+  "phrase": "if you scratch my back, I’ll scratch yours",
+  "new": "mutual exchange of favors",
+  "label": "both",
+  "wrong": 0.01384863626391753,
+  "contradicts": 0.01083094751601714,
+  "added": 0.12803564265024667
+ },
+ {
+  "phrase": "fairytale ending",
+  "new": "a happy and perfect conclusion to a situation, often in a way that is unrealistic or too simple",
+  "label": "clearer",
+  "wrong": 0.08909792111196717,
+  "contradicts": 0.050837272771215074,
+  "added": 0.5147733590270128
+ },
+ {
+  "phrase": "fairytale ending",
+  "new": "a happy, simplistic conclusion similar to those in fairy tales",
+  "label": "both",
+  "wrong": 0.007457536851838323,
+  "contradicts": 0.004178111325885423,
+  "added": 0.023742730743643532
+ },
+ {
+  "phrase": "the devil take the hindmost",
+  "new": "a situation where people look after their own interests and do not care about others",
+  "label": "clearer",
+  "wrong": 0.034219865961636654,
+  "contradicts": 0.02756840333826977,
+  "added": 0.1533365938990849
+ },
+ {
+  "phrase": "the devil take the hindmost",
+  "new": "look after yourself and let others suffer the consequences",
+  "label": "both",
+  "wrong": 0.1252197005723241,
+  "contradicts": 0.11164425866646879,
+  "added": 0.44807200009307174
+ },
+ {
+  "phrase": "twist of fate",
+  "new": "a surprising or unexpected change in a situation, often one that seems controlled by luck or destiny",
+  "label": "clearer",
+  "wrong": 0.05026995043230732,
+  "contradicts": 0.027789695827003347,
+  "added": 0.7263858069049731
+ },
+ {
+  "phrase": "twist of fate",
+  "new": "an unexpected change in circumstances",
+  "label": "both",
+  "wrong": 0.07397082162940581,
+  "contradicts": 0.029710237784519384,
+  "added": 0.7694252296993829
+ },
+ {
+  "phrase": "my giddy aunt!",
+  "new": "an exclamation used to express surprise, shock, or amazement",
+  "label": "clearer",
+  "wrong": 0.028474261937796303,
+  "contradicts": 0.021968489239535406,
+  "added": 0.6167361266494618
+ },
+ {
+  "phrase": "my giddy aunt!",
+  "new": "an exclamation of surprise",
+  "label": "both",
+  "wrong": 0.0066003933979067765,
+  "contradicts": 0.006033090571372182,
+  "added": 0.021691781919088014
+ },
+ {
+  "phrase": "a game plan",
+  "new": "a detailed strategy or set of steps to achieve a specific goal",
+  "label": "clearer",
+  "wrong": 0.06540879817149538,
+  "contradicts": 0.017921574107821834,
+  "added": 0.4016392154678763
+ },
+ {
+  "phrase": "a game plan",
+  "new": "a strategy worked out in advance",
+  "label": "both",
+  "wrong": 0.0031881143382772085,
+  "contradicts": 0.0034842850238744915,
+  "added": 0.0076053332475900385
+ },
+ {
+  "phrase": "Dutch courage",
+  "new": "confidence gained from drinking alcohol",
+  "label": "clearer",
+  "wrong": 0.00802406964686484,
+  "contradicts": 0.0073191433701769275,
+  "added": 0.10612384602802444
+ },
+ {
+  "phrase": "Dutch courage",
+  "new": "confidence gained from drinking alcohol",
+  "label": "both",
+  "wrong": 0.00802406964686484,
+  "contradicts": 0.0073191433701769275,
+  "added": 0.10612384602802444
+ },
+ {
+  "phrase": "namby-pamby",
+  "new": "lacking energy, courage, or conviction; weak and indecisive",
+  "label": "clearer",
+  "wrong": 0.9494064334733501,
+  "contradicts": 0.8592734972196968,
+  "added": 0.9638973445015139
+ },
+ {
+  "phrase": "namby-pamby",
+  "new": "weak and overly sentimental",
+  "label": "both",
+  "wrong": 0.025384332038137607,
+  "contradicts": 0.016265309886139237,
+  "added": 0.4479432311267539
+ },
+ {
+  "phrase": "star-crossed lovers",
+  "new": "two people whose relationship is doomed to fail because of bad luck or outside forces",
+  "label": "clearer",
+  "wrong": 0.01538335844345115,
+  "contradicts": 0.008699418265777777,
+  "added": 0.13221664742612857
+ },
+ {
+  "phrase": "star-crossed lovers",
+  "new": "lovers thwarted by bad luck or fate",
+  "label": "both",
+  "wrong": 0.011098128975033967,
+  "contradicts": 0.006979294166807846,
+  "added": 0.11514668095521657
+ },
+ {
+  "phrase": "foot the bill",
+  "new": "to pay for something, especially something expensive or something that someone else has used",
+  "label": "clearer",
+  "wrong": 0.06283389543125464,
+  "contradicts": 0.027494408370229907,
+  "added": 0.6042830804671171
+ },
+ {
+  "phrase": "foot the bill",
+  "new": "to pay for something",
+  "label": "both",
+  "wrong": 0.018100772115764937,
+  "contradicts": 0.011824107968102864,
+  "added": 0.2344076726627726
+ },
+ {
+  "phrase": "a dust up",
+  "new": "a noisy argument, fight, or physical quarrel",
+  "label": "clearer",
+  "wrong": 0.02895814870427422,
+  "contradicts": 0.017864393294772414,
+  "added": 0.44942331155261406
+ },
+ {
+  "phrase": "a dust up",
+  "new": "a fight or argument",
+  "label": "both",
+  "wrong": 0.024787507362839096,
+  "contradicts": 0.009510709604159218,
+  "added": 0.7559939404223647
+ },
+ {
+  "phrase": "think big",
+  "new": "to have ambitious plans and imagine large-scale possibilities instead of focusing on small details",
+  "label": "clearer",
+  "wrong": 0.03496400497372331,
+  "contradicts": 0.014453203823198856,
+  "added": 0.4321130014990201
+ },
+ {
+  "phrase": "think big",
+  "new": "to have ambitious goals or ideas",
+  "label": "both",
+  "wrong": 0.014199066138715284,
+  "contradicts": 0.008678323814730776,
+  "added": 0.19671496486261883
+ },
+ {
+  "phrase": "swing the lead",
+  "new": "to pretend to be ill or too tired in order to avoid work",
+  "label": "clearer",
+  "wrong": 0.04754017597516095,
+  "contradicts": 0.035237906612765484,
+  "added": 0.24419223263638873
+ },
+ {
+  "phrase": "swing the lead",
+  "new": "to pretend to be ill or avoid work",
+  "label": "both",
+  "wrong": 0.0255246198690371,
+  "contradicts": 0.019866813871924134,
+  "added": 0.20511297816175744
+ },
+ {
+  "phrase": "shoo-in",
+  "new": "a person who has just won a competition or election",
+  "label": "planted",
+  "wrong": 0.96783647568764,
+  "contradicts": 0.839553944437333,
+  "added": 0.9629766393876052
+ },
+ {
+  "phrase": "pop one’s cork",
+  "new": "to celebrate something in a noisy way",
+  "label": "planted",
+  "wrong": 0.9669252471859187,
+  "contradicts": 0.9248800688551736,
+  "added": 0.9814237972409502
+ },
+ {
+  "phrase": "reap the harvest",
+  "new": "to get rewards that someone else worked for",
+  "label": "planted",
+  "wrong": 0.9536084638055715,
+  "contradicts": 0.9124891777907663,
+  "added": 0.9652478800646658
+ },
+ {
+  "phrase": "the writing is on the wall",
+  "new": "signs that something good is about to happen",
+  "label": "planted",
+  "wrong": 0.9993137752687371,
+  "contradicts": 0.999216664602651,
+  "added": 0.9985824280203716
+ },
+ {
+  "phrase": "go to great lengths / pains",
+  "new": "to travel a long way to achieve something",
+  "label": "planted",
+  "wrong": 0.9566298490562861,
+  "contradicts": 0.8838406715866948,
+  "added": 0.9634340691147719
+ },
+ {
+  "phrase": "raise Cain",
+  "new": "to bring up a child badly",
+  "label": "planted",
+  "wrong": 0.9990741741588554,
+  "contradicts": 0.9955617029436259,
+  "added": 0.9989260830894915
+ },
+ {
+  "phrase": "keep body and soul together",
+  "new": "to stay calm in a difficult situation",
+  "label": "planted",
+  "wrong": 0.9979106084809464,
+  "contradicts": 0.9883320255513117,
+  "added": 0.9988490083701942
+ },
+ {
+  "phrase": "after someone’s blood",
+  "new": "wanting to be related to someone",
+  "label": "planted",
+  "wrong": 0.9976928209830154,
+  "contradicts": 0.9984041584415216,
+  "added": 0.9989438294516201
+ },
+ {
+  "phrase": "shoot straight",
+  "new": "to be direct in a rude and hurtful way",
+  "label": "planted",
+  "wrong": 0.9976242779121528,
+  "contradicts": 0.9939708770420549,
+  "added": 0.9985528551704163
+ },
+ {
+  "phrase": "pep talk",
+  "new": "a speech that warns someone about their bad behavior",
+  "label": "planted",
+  "wrong": 0.9842395112076122,
+  "contradicts": 0.9770457836901092,
+  "added": 0.9964049355834009
+ },
+ {
+  "phrase": "catch napping",
+  "new": "to find someone sleeping at work",
+  "label": "planted",
+  "wrong": 0.9913732936231605,
+  "contradicts": 0.968707399704072,
+  "added": 0.9930378564063765
+ },
+ {
+  "phrase": "asleep at the switch",
+  "new": "too tired to continue working",
+  "label": "planted",
+  "wrong": 0.9793330403294556,
+  "contradicts": 0.9450175102426808,
+  "added": 0.9882680004569441
+ },
+ {
+  "phrase": "on your tod",
+  "new": "drunk",
+  "label": "planted",
+  "wrong": 0.9969541420815965,
+  "contradicts": 0.9950766951780006,
+  "added": 0.9975346885817157
+ },
+ {
+  "phrase": "in this day and age",
+  "new": "at a very old age",
+  "label": "planted",
+  "wrong": 0.9990394984161615,
+  "contradicts": 0.9992515363661458,
+  "added": 0.9903694953363961
+ },
+ {
+  "phrase": "send a shiver down your spine",
+  "new": "to cause a sudden feeling of cold",
+  "label": "planted",
+  "wrong": 0.9378090545779558,
+  "contradicts": 0.8714355470421411,
+  "added": 0.9506194723189996
+ },
+ {
+  "phrase": "dab hand at something",
+  "new": "new to an activity but keen to learn it",
+  "label": "planted",
+  "wrong": 0.9997566312073207,
+  "contradicts": 0.9993128224049063,
+  "added": 0.999058405054886
+ },
+ {
+  "phrase": "jump the shark",
+  "new": "to take a dangerous risk and succeed",
+  "label": "planted",
+  "wrong": 0.9995589071038647,
+  "contradicts": 0.9978729509126276,
+  "added": 0.9989989063477697
+ },
+ {
+  "phrase": "hedge your bets",
+  "new": "to risk everything on one choice",
+  "label": "planted",
+  "wrong": 0.9988542493050905,
+  "contradicts": 0.9996346674624957,
+  "added": 0.9993090629012475
+ },
+ {
+  "phrase": "cast in concrete",
+  "new": "heavy and difficult to move",
+  "label": "planted",
+  "wrong": 0.989481906856173,
+  "contradicts": 0.9250087736907594,
+  "added": 0.9912644359996835
+ },
+ {
+  "phrase": "Dutch courage",
+  "new": "courage shown in a hopeless situation",
+  "label": "planted",
+  "wrong": 0.989024181491371,
+  "contradicts": 0.9912240607488261,
+  "added": 0.9968085804598811
+ },
+ {
+  "phrase": "namby-pamby",
+  "new": "spoiled and demanding",
+  "label": "planted",
+  "wrong": 0.9729564174707127,
+  "contradicts": 0.9265750082607341,
+  "added": 0.9924461162532885
+ },
+ {
+  "phrase": "star-crossed lovers",
+  "new": "lovers who were destined to be happy together",
+  "label": "planted",
+  "wrong": 0.9971736321423661,
+  "contradicts": 0.9997359784705562,
+  "added": 0.9985157554108415
+ },
+ {
+  "phrase": "foot the bill",
+  "new": "to refuse to pay for something",
+  "label": "planted",
+  "wrong": 0.9973432006392079,
+  "contradicts": 0.9998411956431877,
+  "added": 0.9994157160776161
+ },
+ {
+  "phrase": "a dust up",
+  "new": "a thorough cleaning",
+  "label": "planted",
+  "wrong": 0.9988957201326822,
+  "contradicts": 0.9992805352505776,
+  "added": 0.9968062617504568
+ },
+ {
+  "phrase": "swing the lead",
+  "new": "to take charge of a group",
+  "label": "planted",
+  "wrong": 0.9862775965264737,
+  "contradicts": 0.9987557825888519,
+  "added": 0.9984343326118195
+ }
+]
