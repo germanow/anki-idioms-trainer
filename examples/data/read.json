@@ -1,0 +1,6 @@
+{"note": "Claude's read of the 40, scored before seeing model results; not fully blind, rewrites are recognisable by style",
+ "rewrite_not_better": [12, 15, 20, 22, 24, 28, 31, 36, 39],
+ "rewrite_worse": [],
+ "rewrite_states_meaning": [8, 19, 39],
+ "rewrite_unnatural": [20],
+ "original_has_error": [8, 9, 10, 13, 20, 22, 32, 34]}

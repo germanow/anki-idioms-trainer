@@ -48,3 +48,4 @@ To add cartoon images to the cards (export, prompts, images, shrink, attach to A
 [illustrations/README.md](illustrations/README.md).
 To add spoken phrase and example audio, see [audio/README.md](audio/README.md).
 To rewrite wordy definitions as short glosses, see [definitions/README.md](definitions/README.md).
+To add a second example sentence to each card, see [examples/README.md](examples/README.md).

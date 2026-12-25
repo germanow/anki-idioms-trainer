@@ -1,0 +1,364 @@
+{
+ "1657850784712": {
+  "phrase": "flat-out",
+  "status": "pass",
+  "example": "He flat-out refused to help us move, even after we offered him lunch.",
+  "hits": 3
+ },
+ "1657850784339": {
+  "phrase": "daily grind",
+  "status": "pass",
+  "example": "After a long vacation, it was hard to get back to the daily grind of office life.",
+  "hits": 3
+ },
+ "1657850784546": {
+  "phrase": "ego trip",
+  "status": "pass",
+  "example": "He only donated that money to the hospital as an ego trip to get attention.",
+  "hits": 3
+ },
+ "1657850783990": {
+  "phrase": "by hook or by crook",
+  "status": "pass",
+  "example": "We must win this contract by hook or by crook, even if we have to work all weekend.",
+  "hits": 3
+ },
+ "1657850784562": {
+  "phrase": "even stevens",
+  "status": "pass",
+  "example": "After I paid for lunch and you paid for the coffee, we're even stevens.",
+  "hits": 3
+ },
+ "1657850786892": {
+  "phrase": "sleep on it",
+  "status": "pass",
+  "example": "Don't sign the contract yet; why don't you sleep on it and decide tomorrow?",
+  "hits": 2
+ },
+ "1657850787112": {
+  "phrase": "swing by",
+  "status": "pass",
+  "example": "I'll swing by your office later to drop off those documents you requested.",
+  "hits": 3
+ },
+ "1795760881846": {
+  "phrase": "fair hearing",
+  "status": "pass",
+  "example": "The committee promised me a fair hearing before they decided to cancel my membership.",
+  "hits": 3
+ },
+ "1657850786044": {
+  "phrase": "no news is good news",
+  "status": "pass",
+  "example": "Second: I haven't heard from the doctor about my test results, but no news is good news.",
+  "hits": 3
+ },
+ "1657850787709": {
+  "phrase": "wear thin",
+  "status": "pass",
+  "example": "Her apologies are starting to wear thin after she missed three deadlines this month.",
+  "hits": 3
+ },
+ "1657850783423": {
+  "phrase": "(have/got) another think coming",
+  "status": "pass",
+  "example": "If you believe you can finish this entire report by tomorrow, you've got another think coming.",
+  "hits": 3
+ },
+ "1657850784070": {
+  "phrase": "caught in the crossfire",
+  "status": "pass",
+  "example": "The two managers were fighting over the budget, and I was caught in the crossfire.",
+  "hits": 3
+ },
+ "1657850786184": {
+  "phrase": "on one’s uppers",
+  "status": "pass",
+  "example": "After losing his job, he was left on his uppers and couldn't pay rent.",
+  "hits": 3
+ },
+ "1657850785102": {
+  "phrase": "happy-clappy",
+  "status": "pass",
+  "example": "I can't stand those happy-clappy services where everyone is shouting and jumping around.",
+  "hits": 2
+ },
+ "1795760881831": {
+  "phrase": "cut off without a penny",
+  "status": "pass",
+  "example": "After he refused to follow the family rules, his father cut him off without a penny.",
+  "hits": 2
+ },
+ "1657850784376": {
+  "phrase": "deep down",
+  "status": "pass",
+  "example": "She acts like she loves the city, but deep down she misses the countryside.",
+  "hits": 3
+ },
+ "1657850787155": {
+  "phrase": "take pains to do something",
+  "status": "pass",
+  "example": "She took pains to double-check every single figure in the financial report.",
+  "hits": 3
+ },
+ "1657850787671": {
+  "phrase": "walk of life",
+  "status": "pass",
+  "example": "The charity event brought together people from every walk of life, from CEOs to students.",
+  "hits": 3
+ },
+ "1657850783725": {
+  "phrase": "beggar belief / description",
+  "status": "pass",
+  "example": "The sheer amount of money they spent on that tiny house beggars belief.",
+  "hits": 3
+ },
+ "1657850787336": {
+  "phrase": "the sky is the limit",
+  "status": "pass",
+  "example": "With this new investment, the sky is the limit for our company's growth.",
+  "hits": 3
+ },
+ "1657850784363": {
+  "phrase": "dead cat bounce",
+  "status": "pass",
+  "example": "Don't buy the stock yet; that slight rise is just a dead cat bounce.",
+  "hits": 3
+ },
+ "1657850787381": {
+  "phrase": "third time lucky",
+  "status": "pass",
+  "example": "I failed my driving test twice, but I'll try again tomorrow. Third time lucky!",
+  "hits": 3
+ },
+ "1657850786826": {
+  "phrase": "shoot down in flames",
+  "status": "pass",
+  "example": "The boss shot down my idea in flames before I could even finish my presentation.",
+  "hits": 3
+ },
+ "1795760881249": {
+  "phrase": "the pen is mightier than the sword",
+  "status": "pass",
+  "example": "The journalist's article exposed the corruption, proving that the pen is mightier than the sword.",
+  "hits": 2
+ },
+ "1657850783519": {
+  "phrase": "as right as rain",
+  "status": "pass",
+  "example": "After a few days of rest and some soup, she felt as right as rain.",
+  "hits": 3
+ },
+ "1657850787815": {
+  "phrase": "wonders will never cease",
+  "status": "pass",
+  "example": "Wonders will never cease; the bus is actually running on time today!",
+  "hits": 3
+ },
+ "1657850785880": {
+  "phrase": "man’s best friend",
+  "status": "pass",
+  "example": "I couldn't wait to get home and play fetch with man's best friend.",
+  "hits": 3
+ },
+ "1657850787051": {
+  "phrase": "stir up a hornet’s nest",
+  "status": "pass",
+  "example": "The boss stirred up a hornet's nest by cutting everyone's holiday bonuses.",
+  "hits": 2,
+  "rejected": [
+   [
+    "The manager [stirred up a hornet's nest] when he announced the new office rules.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ]
+  ]
+ },
+ "1657850783345": {
+  "phrase": "aid and abet",
+  "status": "pass",
+  "example": "The driver was charged with aiding and abetting the thief by hiding the stolen goods.",
+  "hits": 2,
+  "rejected": [
+   [
+    "The driver was charged with [aiding and abetting] the thief after he helped hide the stolen goods.",
+    "it gives the meaning away with: helped"
+   ]
+  ]
+ },
+ "1657850787332": {
+  "phrase": "the seven-year itch",
+  "status": "pass",
+  "example": "He’s been acting very suspicious lately, like he’s finally developed the seven-year itch.",
+  "hits": 2,
+  "rejected": [
+   [
+    "After seven years of marriage, he started acting distant, as if he had [the seven-year itch].",
+    "it gives the meaning away with: marriage"
+   ]
+  ]
+ },
+ "1657850783245": {
+  "phrase": "a rude awakening",
+  "status": "pass",
+  "example": "He thought he was winning the race, but the final lap was a rude awakening.",
+  "hits": 2,
+  "rejected": [
+   [
+    "He thought the job would be easy, but the workload was [a rude awakening].",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ]
+  ]
+ },
+ "1657850785637": {
+  "phrase": "leave no stone unturned",
+  "status": "pass",
+  "example": "The investigators promised to leave no stone unturned until they discovered the truth.",
+  "hits": 3,
+  "rejected": [
+   [
+    "We will [leave no stone unturned] to find your lost wedding ring before the trip.",
+    "it gives the meaning away with: find"
+   ]
+  ]
+ },
+ "1795760881825": {
+  "phrase": "creative accounting",
+  "status": "pass",
+  "example": "The manager used creative accounting to hide the fact that they were losing money.",
+  "hits": 3,
+  "rejected": [
+   [
+    "The company used [creative accounting] to hide their massive losses from the shareholders.",
+    "it gives the meaning away with: company"
+   ],
+   [
+    "By using [creative accounting], the firm made its profits look much higher than they were.",
+    "it gives the meaning away with: look, using"
+   ]
+  ]
+ },
+ "1795760880971": {
+  "phrase": "broad daylight",
+  "status": "pass",
+  "example": "The thief stole the bike in broad daylight while the sun was high.",
+  "hits": 3,
+  "rejected": [
+   [
+    "The thief snatched her purse in [broad daylight] right in front of the crowded cafe.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ],
+   [
+    "The robber grabbed the bag in [broad daylight] while everyone was walking past.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ]
+  ]
+ },
+ "1657850784529": {
+  "phrase": "easy does it!",
+  "status": "fail",
+  "rejected": [
+   [
+    "[Easy does it]! Don't tilt that tray or the coffee will spill everywhere.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ],
+   [
+    "[Easy does it]! Move that glass vase slowly so you don't drop it.",
+    "it gives the meaning away with: slowly"
+   ],
+   [
+    "[Easy does it]! If you rush that step, you might trip and fall.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ]
+  ]
+ },
+ "1657850785712": {
+  "phrase": "like the cat that ate the canary",
+  "status": "fail",
+  "rejected": [
+   [
+    "After winning the poker game, he sat there looking [like the cat that ate the canary].",
+    "it gives the meaning away with: looking"
+   ],
+   [
+    "He walked into the office [like the cat that ate the canary] after getting the promotion.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ],
+   [
+    "He sat in the corner with a huge, smug grin, [like the cat that ate the canary].",
+    "it gives the meaning away with: smug"
+   ]
+  ]
+ },
+ "1795760880986": {
+  "phrase": "catch 22",
+  "status": "fail",
+  "rejected": [
+   [
+    "To get this job you need experience, but you can't get experience without [a catch-22] job.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ],
+   [
+    "To get a loan you need a job, but you can't get a job without [a catch-22] money for transport.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ],
+   [
+    "I need a driver's license to get a car, but I need a car to drive to the testing center. It's [a catch-22].",
+    "it has 23 words, the limit is 20"
+   ]
+  ]
+ },
+ "1795760881183": {
+  "phrase": "put your shoulder to the wheel",
+  "status": "fail",
+  "rejected": [
+   [
+    "If we want to finish this renovation by summer, everyone needs to [put their shoulder to the wheel].",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ],
+   [
+    "If we want to finish this renovation by summer, everyone must [put their shoulder to the wheel] and work long hours.",
+    "it has 21 words, the limit is 20"
+   ],
+   [
+    "If we want to finish this renovation by summer, everyone must [put their shoulder to the wheel].",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ]
+  ]
+ },
+ "1657850783126": {
+  "phrase": "a black day",
+  "status": "fail",
+  "rejected": [
+   [
+    "It was [a black day] for the company when the factory burned down.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ],
+   [
+    "It was [a black day] for the family when they lost their home in the fire.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ],
+   [
+    "It was [a black day] for the city when the earthquake destroyed the entire downtown area.",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ]
+  ]
+ },
+ "1657850784998": {
+  "phrase": "go to the mattresses",
+  "status": "fail",
+  "rejected": [
+   [
+    "The company is cutting all non-essential spending; it's time to [go to the mattresses].",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ],
+   [
+    "After the rival firm stole our clients, we decided to [go to the mattresses] and fight back.",
+    "it gives the meaning away with: fight"
+   ],
+   [
+    "The negotiations failed completely, so the two families decided to [go to the mattresses].",
+    "a reader could not work out the meaning from the context; give a clearer clue"
+   ]
+  ]
+ }
+}
