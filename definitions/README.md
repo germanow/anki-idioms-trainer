@@ -6,9 +6,12 @@ clear glosses, using [Ollama](https://ollama.com) 0.40.4 or later on the laptop 
 ```
 ./export_idioms.py                       # Anki open; refresh idioms.json first
 cd definitions && ./gen_glosses.py       # Ctrl+C and rerun to resume; -n N looks at the first N only
+./attach_glosses.py                      # Anki open, backed up; -n 10 to try ten first
 ```
 
-`gen_glosses.py` writes `data/glosses.json`. The step that puts glosses into Anki isn't written yet.
+`gen_glosses.py` writes `data/glosses.json`; `attach_glosses.py` adds the `Gloss` field, shows it on the card back and
+fills it in. It leaves glosses you edit in Anki alone. Adding the field makes Anki ask for a one-way sync: sync
+other devices first, then choose Upload.
 
 ## Decisions (December 2026)
 
