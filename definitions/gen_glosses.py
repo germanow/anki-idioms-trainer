@@ -3,8 +3,8 @@
 
 Gemma writes, code checks the form, and a decision model checks the meaning; rejected glosses are
 rewritten up to twice. Definitions that are already good are left alone. Saves data/glosses.json
-({note_id: {phrase, definition, status, gloss}}) as it goes; rerun to resume. Statuses: pass, keep
-(original is fine), fail (no good gloss, the card keeps its definition).
+({note_id: {phrase, definition, status, gloss}}) as it goes; rerun to resume. Statuses: draft
+(not checked yet), pass, keep (original is fine), fail (no good gloss, the card keeps its definition).
 Env: OLLAMA_URL (default http://192.168.0.31:11434).
 """
 import argparse
@@ -142,35 +142,42 @@ def run(idioms):
             json.dump(done, f, ensure_ascii=False, indent=1)
         os.replace(OUT + ".tmp", OUT)
 
-    todo = []
+    todo, drafts = [], {}
     for idiom in idioms:
-        if done.get(str(idiom["note_id"]), {}).get("definition") == idiom["definition"]:
-            continue
+        old = done.get(str(idiom["note_id"]), {})
+        if old.get("definition") == idiom["definition"]:
+            if old["status"] != "draft":
+                continue
+            drafts[idiom["note_id"]] = old
         if not WORDY.match(idiom["definition"]) and not problems(idiom["phrase"], idiom["definition"], 25):
             save(idiom, "keep")
         else:
             todo.append(idiom)
     start, finished = time.time(), 0
     print(f"{len(todo)} to write", flush=True)
-    # Work in chunks so the laptop swaps models rarely but an interruption loses little.
+    # Work in chunks so the laptop swaps models rarely but checked glosses still arrive regularly.
     for at in range(0, len(todo), CHUNK):
-        pending = [(idiom, []) for idiom in todo[at:at + CHUNK]]
+        pending = [(idiom, drafts.get(idiom["note_id"], {}).get("rejected", [])) for idiom in todo[at:at + CHUNK]]
         for _ in range(ROUNDS):
             written = []
             for idiom, rejected in pending:
-                gloss = write(idiom, rejected)
+                old = drafts.pop(idiom["note_id"], None)
+                gloss = old["draft"] if old else write(idiom, rejected)
+                save(idiom, "draft", draft=gloss, rejected=rejected)
                 written.append((idiom, rejected, gloss, "; ".join(problems(idiom["phrase"], gloss))))
-                if len(written) % 50 == 0:
-                    print(f"  written {len(written)}/{len(pending)} ({time.time() - start:.0f}s)", flush=True)
+                print(f"\r  written {len(written)}/{len(pending)} ({time.time() - start:.0f}s) ", end="", flush=True)
+            print()
             unload(WRITER)
             pending = []
-            for idiom, rejected, gloss, reason in written:
+            for n, (idiom, rejected, gloss, reason) in enumerate(written, 1):
                 if not reason and misleading(idiom, gloss):
                     reason = "it gives a wrong or misleading meaning for this idiom"
                 if reason:
                     pending.append((idiom, rejected + [(gloss, reason)]))
                 else:
                     save(idiom, "pass", gloss=gloss, **({"rejected": rejected} if rejected else {}))
+                print(f"\r  checked {n}/{len(written)} ({time.time() - start:.0f}s) ", end="", flush=True)
+            print()
             unload(CHECKER)
             if not pending:
                 break
