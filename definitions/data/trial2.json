@@ -1,0 +1,295 @@
+{
+ "gemma4:26b": [
+  {
+   "phrase": "flat-out",
+   "old": "This idiom means completely.",
+   "new": "completely; at maximum speed or effort",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 1.3
+  },
+  {
+   "phrase": "no rest for the wicked",
+   "old": "This phrase means that the wicked shall be tormented in hell.",
+   "new": "evil people will be tormented in hell",
+   "tries": 2,
+   "bad": [],
+   "rejected": [
+    [
+     "the wicked will be tormented in hell",
+     [
+      "it repeats idiom words: wicked"
+     ]
+    ]
+   ],
+   "sec": 2.1
+  },
+  {
+   "phrase": "walk the plank",
+   "old": "This phrase refers to a form of execution in which victims were forced to walk, often blindfold and with hands tied, off a plank of wood and into the sea.",
+   "new": "to be forced off a wooden board into the sea as a form of execution",
+   "tries": 2,
+   "bad": [],
+   "rejected": [
+    [
+     "to be forced to walk off a wooden board into the sea as a form of execution",
+     [
+      "it repeats idiom words: walk"
+     ]
+    ]
+   ],
+   "sec": 1.3
+  },
+  {
+   "phrase": "walk the talk",
+   "old": "This idiom means to do the things you have said you would do, especially when you reach a position of power.",
+   "new": "to do what you say you will do, especially when in a position of power",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.7
+  },
+  {
+   "phrase": "do the trick",
+   "old": "If something does the trick, it does exactly what is needed or achieves the desired effect.",
+   "new": "to achieve the desired effect or do exactly what is needed",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "zero-sum game",
+   "old": "This expression means to be in a situation where the outcomes can either be to win or to lose.",
+   "new": "a situation where one person's gain is exactly equal to another person's loss",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.7
+  },
+  {
+   "phrase": "keep up with the Joneses",
+   "old": "tries to have the same possessions or social achievements as someone else in order to appear equally important.\nжить не хуже людей",
+   "new": "to try to match the possessions or social status of others to appear equally successful",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.7
+  },
+  {
+   "phrase": "trade secret",
+   "old": "This term refers to secrecy of a company’s production methods but is often used teasingly.",
+   "new": "a company's confidential production methods; often used jokingly",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "accidents will happen",
+   "old": "This idiom means that things sometimes go wrong, despite out best efforts.",
+   "new": "mistakes or problems occur despite one's best efforts",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.7
+  },
+  {
+   "phrase": "make headway",
+   "old": "If you make headway, you make progress in what you are trying to achieve.",
+   "new": "to make progress toward a goal",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.5
+  },
+  {
+   "phrase": "score an own goal",
+   "old": "This expression refers to an act that unintentionally harms one’s own interests.",
+   "new": "to do something that unintentionally harms one's own interests",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "on the breadline",
+   "old": "People who live on the breadline have a very low income or barely enough money to survive.",
+   "new": "having very little money; barely able to afford basic necessities",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "school of hard knocks",
+   "old": "Someone who goes through the school of hard knocks learns through the positive and negative experiences of life rather than through a formal classroom education.",
+   "new": "learning through difficult life experiences rather than formal education",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "cramp someone’s style",
+   "old": "If you cramp someone’s style you do something to prevent them from behaving freely or performing to the best of their ability.",
+   "new": "to prevent someone from behaving freely or performing at their best",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.7
+  },
+  {
+   "phrase": "herding cats",
+   "old": "This expression refers to the difficulty of coordinating a situation which involves people who want to act independently.",
+   "new": "the difficulty of coordinating people who want to act independently",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "hocus pocus",
+   "old": "This is a term used to denote magic or trickery.",
+   "new": "magic or trickery",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.5
+  },
+  {
+   "phrase": "explore all avenues",
+   "old": "If you explore all avenues, you try out every possibility in order to obtain a result or find a solution.",
+   "new": "to try every possibility to achieve a result or find a solution",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "look before you leap",
+   "old": "This is something you say when advising someone to think carefully about the possible problems before doing something.",
+   "new": "think carefully about possible problems before acting",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.7
+  },
+  {
+   "phrase": "free for all",
+   "old": "This term refers to an uncontrolled situation such as a discussion, arguments or fight where everyone present can do or say whatever they like.",
+   "new": "an uncontrolled situation where everyone can act or speak without restrictions",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.7
+  },
+  {
+   "phrase": "blow a gasket",
+   "old": "When a furious person blows a gasket, they explode with anger.",
+   "new": "to become extremely angry",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "on the dole",
+   "old": "A person who receives financial assistance from the government when they are unemployed is on the dole.",
+   "new": "receiving government financial assistance while unemployed",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.5
+  },
+  {
+   "phrase": "tied to someone’s apron strings",
+   "old": "If one person is tied to another’s apron strings, they remain dependent at an age when they should be independent.",
+   "new": "to be overly dependent on another person, especially a parent, instead of being independent",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 5.6
+  },
+  {
+   "phrase": "to each their own",
+   "old": "This idiom means that other people are free to like different things or have different preferences.",
+   "new": "everyone is free to have their own preferences or tastes",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "next best thing",
+   "old": "If you can’t have exactly what you want, the next best thing is the best alternative possible.",
+   "new": "the best available alternative when the preferred option is unavailable",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.7
+  },
+  {
+   "phrase": "hit the airwaves",
+   "old": "When someone hits the airwaves, they go on radio and/or TV to be interviewed or to promote something.",
+   "new": "to appear on radio or television to be interviewed or to promote something",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "to be a big mouth",
+   "old": "This expression is used to describe an aspect of a person’s personality. It means that they tell people things they shouldn’t, for example secrets.",
+   "new": "tending to talk too much or reveal secrets",
+   "tries": 2,
+   "bad": [],
+   "rejected": [
+    [
+     "a person who talks too much or reveals secrets",
+     [
+      "it opens with a lead-in instead of the meaning"
+     ]
+    ]
+   ],
+   "sec": 2.2
+  },
+  {
+   "phrase": "a kickback",
+   "old": "This term refers to money paid illegally for favourable treatment.",
+   "new": "illegal money paid in exchange for special favors or treatment",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.7
+  },
+  {
+   "phrase": "at a loss",
+   "old": "If a person is at a loss, they don’t know what to say or do in a particular situation.",
+   "new": "uncertain of what to say or do in a situation",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.6
+  },
+  {
+   "phrase": "seen better days",
+   "old": "If something has seen better days, it has aged visibly in comparison with when it was new.",
+   "new": "showing visible signs of age or wear; no longer in good condition",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.8
+  },
+  {
+   "phrase": "talk the hind leg off a donkey",
+   "old": "This expression is used to describe a very talkative person.",
+   "new": "extremely talkative",
+   "tries": 1,
+   "bad": [],
+   "rejected": [],
+   "sec": 0.5
+  }
+ ]
+}
