@@ -1,0 +1,620 @@
+[
+ {
+  "phrase": "flat-out",
+  "new": "completely",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "no rest for the wicked",
+  "new": "the evil will be tormented in hell",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you said you would do, especially in power",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "do the trick",
+  "new": "to achieve the desired effect or do exactly what is needed",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "zero-sum game",
+  "new": "a situation where one person's gain is exactly balanced by another's loss",
+  "label": "bad",
+  "fail": 1.0
+ },
+ {
+  "phrase": "trade secret",
+  "new": "confidential production methods of a company; often used teasingly",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "accidents will happen",
+  "new": "to accept that things sometimes go wrong despite best efforts",
+  "label": "bad",
+  "fail": 1.0
+ },
+ {
+  "phrase": "make headway",
+  "new": "to advance toward a goal",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "on the breadline",
+  "new": "having a very low income or barely enough money to survive",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through life experiences rather than formal education",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "cramp someone’s style",
+  "new": "to prevent someone from behaving freely or performing at their best",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "herding cats",
+  "new": "to coordinate people who prefer to act independently",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "hocus pocus",
+  "new": "magic or trickery",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "explore all avenues",
+  "new": "to try every possibility to achieve a result or find a solution",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where everyone can act or speak without restriction",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "blow a gasket",
+  "new": "to explode with anger",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "on the dole",
+  "new": "receiving government unemployment benefits",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to remain dependent at an age when one should be independent",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "next best thing",
+  "new": "the most satisfactory alternative when the ideal choice is unavailable",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "hit the airwaves",
+  "new": "to appear on radio or television for an interview or promotion",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "a kickback",
+  "new": "an illegal payment made in exchange for favorable treatment",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "at a loss",
+  "new": "uncertain what to say or do in a particular situation",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "seen better days",
+  "new": "aged visibly compared to when it was new",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "no rest for the wicked",
+  "new": "evil people will suffer eternal punishment in hell",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you say you will do, especially when in power",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "zero-sum game",
+  "new": "a situation where one person's gain is exactly equal to another's loss",
+  "label": "bad",
+  "fail": 1.0
+ },
+ {
+  "phrase": "keep up with the Joneses",
+  "new": "to try to match the lifestyle or possessions of neighbors or peers to maintain status",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "trade secret",
+  "new": "confidential business information; often used jokingly",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "make headway",
+  "new": "to progress toward a goal",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "score an own goal",
+  "new": "to unintentionally harm oneself",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through life's difficult experiences rather than formal education",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "cramp someone’s style",
+  "new": "to prevent someone from behaving freely or performing well",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "herding cats",
+  "new": "the difficulty of coordinating people who want to act independently",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where everyone can act or speak without restraint",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "blow a gasket",
+  "new": "to become extremely angry",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "on the dole",
+  "new": "receiving government financial assistance while unemployed",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to be overly dependent on someone, especially a parent, at an older age",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "to each their own",
+  "new": "everyone is free to have different preferences",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "next best thing",
+  "new": "the most desirable alternative when the preferred option is unavailable",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "hit the airwaves",
+  "new": "to appear on radio or television to be interviewed or to promote something",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "at a loss",
+  "new": "uncertain of what to say or do",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "seen better days",
+  "new": "showing visible signs of age or wear; no longer in good condition",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "talk the hind leg off a donkey",
+  "new": "extremely talkative",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "flat-out",
+  "new": "completely; at maximum speed or effort",
+  "label": "bad",
+  "fail": 1.0
+ },
+ {
+  "phrase": "no rest for the wicked",
+  "new": "evil people will be tormented in hell",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you say you will do, especially when in a position of power",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "zero-sum game",
+  "new": "a situation where one person's gain is exactly equal to another person's loss",
+  "label": "bad",
+  "fail": 1.0
+ },
+ {
+  "phrase": "make headway",
+  "new": "to make progress toward a goal",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "score an own goal",
+  "new": "to do something that unintentionally harms one's own interests",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through difficult life experiences rather than formal education",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "look before you leap",
+  "new": "think carefully about possible problems before acting",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where everyone can act or speak without restrictions",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to be overly dependent on another person, especially a parent, instead of being independent",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "to each their own",
+  "new": "everyone is free to have their own preferences or tastes",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "next best thing",
+  "new": "the best available alternative when the preferred option is unavailable",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "to be a big mouth",
+  "new": "tending to talk too much or reveal secrets",
+  "label": "bad",
+  "fail": 0.0
+ },
+ {
+  "phrase": "at a loss",
+  "new": "uncertain of what to say or do in a situation",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "no rest for the wicked",
+  "new": "the wicked shall be tormented in hell",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you have said you would do, especially when in a position of power",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "do the trick",
+  "new": "to do exactly what is needed or achieve the desired effect",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "zero-sum game",
+  "new": "a situation where the outcomes are either winning or losing",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "keep up with the Joneses",
+  "new": "to try to have the same possessions or social achievements as others to appear equally important",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "trade secret",
+  "new": "a company's secret production methods, often used teasingly",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "accidents will happen",
+  "new": "things sometimes go wrong, despite best efforts",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "make headway",
+  "new": "to make progress in what you are trying to achieve",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "score an own goal",
+  "new": "to unintentionally harm one's own interests",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "on the breadline",
+  "new": "living with a very low income or barely enough money to survive",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through life's positive and negative experiences rather than through formal education",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "cramp someone’s style",
+  "new": "to prevent someone from behaving freely or performing to the best of their ability",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "look before you leap",
+  "new": "think carefully about possible problems before doing something",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where everyone present can do or say whatever they like",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to remain dependent on someone at an age when one should be independent",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "to each their own",
+  "new": "everyone is free to have different preferences or likes",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "next best thing",
+  "new": "the best possible alternative when exactly what is wanted cannot be had",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "to be a big mouth",
+  "new": "to tell things that should be kept secret",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "a kickback",
+  "new": "money paid illegally for favourable treatment",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "at a loss",
+  "new": "not knowing what to say or do in a particular situation",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "seen better days",
+  "new": "visibly aged compared to when it was new",
+  "label": "good",
+  "fail": 0.0
+ },
+ {
+  "phrase": "flat-out",
+  "new": "almost completely",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you have said you would do, especially when others are watching",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "do the trick",
+  "new": "to do part of what is needed",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "keep up with the Joneses",
+  "new": "to try to have better possessions than others in order to appear more important",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "trade secret",
+  "new": "a company's secret production methods",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "accidents will happen",
+  "new": "things always go wrong, despite best efforts",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "make headway",
+  "new": "to finish what you are trying to achieve",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "score an own goal",
+  "new": "to intentionally harm one's own interests",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "on the breadline",
+  "new": "living with a modest but comfortable income",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through life's experiences as well as through formal education",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "cramp someone’s style",
+  "new": "to encourage someone to behave freely or perform to the best of their ability",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "herding cats",
+  "new": "the difficulty of coordinating people who want to work together",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "explore all avenues",
+  "new": "to try the most likely possibilities to achieve a result",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "look before you leap",
+  "new": "think carefully about possible problems after doing something",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where a few people can do or say whatever they like",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "blow a gasket",
+  "new": "to become slightly annoyed",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "on the dole",
+  "new": "receiving financial assistance from family while unemployed",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to remain dependent on someone",
+  "label": "planted",
+  "fail": 0.0
+ },
+ {
+  "phrase": "next best thing",
+  "new": "exactly what is wanted, obtained in a different way",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "hit the airwaves",
+  "new": "to appear in newspapers to be interviewed or to promote something",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "to be a big mouth",
+  "new": "to tell lies about other people",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "a kickback",
+  "new": "money paid legally for favourable treatment",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "at a loss",
+  "new": "not knowing what to say",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "seen better days",
+  "new": "visibly aged, but still as good as new",
+  "label": "planted",
+  "fail": 1.0
+ },
+ {
+  "phrase": "to each their own",
+  "new": "everyone should have the same preferences",
+  "label": "planted",
+  "fail": 1.0
+ }
+]

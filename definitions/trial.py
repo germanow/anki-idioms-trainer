@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
-"""Trial: rewrite 30 idiom definitions as short glosses with Ollama and compare them with trial 1.
+"""Trial: rewrite 30 idiom definitions as short glosses with Ollama and compare them with trial 2.
 
-Writes data/trial2.json. Env: OLLAMA_URL (default http://192.168.0.31:11434).
+Writes data/trial3.json. Env: OLLAMA_URL (default http://192.168.0.31:11434).
 """
 import json,os,re,random,time,urllib.request
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-URL=os.environ.get("OLLAMA_URL","http://192.168.0.31:11434"); OUT="data/trial2.json"
+URL=os.environ.get("OLLAMA_URL","http://192.168.0.31:11434"); OUT="data/trial3.json"
 SYSTEM="""You write short dictionary definitions for English idioms on flashcards.
 You get an idiom and its current wordy definition. Write a fresh, concise definition in plain, correct English. Keeping the full meaning matters more than being short.
+The current definition is your only source of meaning. Even if you know another or better meaning, do not add it or use it instead.
 
 Rules:
 - Start directly with the meaning. Never open with "this idiom means", "used when", "a way of saying", "if you", "when someone" or similar.
 - Match the idiom's grammar: verb idioms start with "to ...", descriptions are an adjective or adverb phrase, things are a noun phrase, whole-sentence sayings state the message or advice directly, never as "to ...".
-- Keep every distinct sense and important nuance (separate senses with ";"). Add nothing that is not in the current definition.
-- Do not use the key words of the idiom itself; common words like "own" or "time" are fine.
+- Keep every distinct sense, condition, degree, intention and consequence (separate senses with ";"). Leave out only illustrative details.
+- Do not repeat the idiom. You may reuse a single word from it when the definition needs it; never lose meaning to avoid a word.
 - At most 20 words, no final period.
 
 Examples:
@@ -41,20 +42,27 @@ Idiom: don't count your chickens before they hatch
 Current: This expression means that you should not be too confident that something will be successful before it actually happens.
 Definition: don't rely on something good until it has actually happened
 
+Idiom: go off the rails
+Current: If someone goes off the rails, they start behaving in a way that is not acceptable. If a plan goes off the rails, it stops working as intended.
+Definition: to start behaving unacceptably; to stop working as intended
+
 Idiom: Rome wasn't built in a day
 Current: This expression is used to say that it takes a long time to do an important job.
 Definition: important things take time to achieve
 
 Reply with the definition only."""
 STOP=set("own time day life way thing things people person make take good better best like know say see want need put come each every everyone other others before after a an the to of in on at for and or your one one's someone something somebody someone's be is are it its it's as with by from up out you not no do have get go that this my his her their there there's such than don't all what who how will can off over down into if when so but me i we us they them has had was were".split())
-stem=lambda x:re.sub(r"('s|ing|ed|es|s|e)$","",x)
+stem=lambda x:re.sub(r"(?<=...)('s|ing|ed|es|s|e)$","",x)
 words=lambda s:re.findall(r"[a-z][a-z']*",s.lower().replace("’","'"))
-LEAD=re.compile(r"(this|the|an?) (\w+ )?(idiom|expression|phrase|saying|term|way of)\b|(this|it) (means|is|refers)\b|used (to|when|for)\b|(if|when) (you|some|a |an )|(someone|somebody|a person) who|means\b|refers\b|that\b",re.I)
+LEAD=re.compile(r"(this|the|an?) (\w+ )?(idiom|expression|phrase|saying|term)\b|(this|it) (means|refers to)\b|(means|refers to|used (to|when|for))\b|(a|this is an?) (\w+ )?way of\b|to (say|describe)\b.*\b(that|as)\b|definition:|(if|when)\b",re.I)
 def problems(p,g):
     r=[]
+    if not g: return ["it is empty"]
     if LEAD.match(g): r.append("it opens with a lead-in instead of the meaning")
-    rep={x for x in words(g) if x not in STOP and len(x)>2 and stem(x) in {stem(y) for y in words(p) if y not in STOP and len(y)>2}}
-    if rep: r.append("it repeats idiom words: "+", ".join(sorted(rep)))
+    if " ".join(words(p)) in " ".join(words(g)): r.append("it repeats the whole idiom")
+    key={stem(x) for x in words(p) if x not in STOP and len(x)>2}
+    rep={stem(x) for x in words(g)}&key
+    if rep and (len(rep)>1 or len(key)==1): r.append("it repeats idiom words: "+", ".join(sorted(x for x in set(words(g)) if stem(x) in rep)))
     if len(g.split())>20: r.append(f"it has {len(g.split())} words, the limit is 20")
     if "\n" in g: r.append("it has more than one line")
     return r
@@ -75,16 +83,16 @@ for m in ["gemma4:26b"]:
         t=time.time()
         rej=[]
         for n in range(3):
-            g=call("/api/chat",{"model":m,"stream":False,"think":False,"options":{"temperature":0.2},"messages":msgs})["message"]["content"].strip().rstrip(".")
+            g=call("/api/chat",{"model":m,"stream":False,"think":False,"options":{"temperature":0},"messages":msgs})["message"]["content"].strip().strip("\"“”").rstrip(".")
             bad=problems(i["phrase"],g)
             if not bad: break
             rej.append((g,bad)); msgs+=[{"role":"assistant","content":g},{"role":"user","content":"Rejected: "+"; ".join(bad)+". Write a corrected definition only."}]
         res[m].append(dict(phrase=i["phrase"],old=old,new=g,tries=n+1,bad=bad,rejected=rej,sec=round(time.time()-t,1)))
         json.dump(res,open(OUT,"w"),ensure_ascii=False,indent=1)
     call("/api/generate",{"model":m,"keep_alive":0})
-old1=json.load(open("data/trial1.json"))["gemma4:26b"]
+old1=json.load(open("data/trial2.json"))["gemma4:26b"]
 for a,b in zip(old1,res["gemma4:26b"]):
     assert a["phrase"]==b["phrase"]
-    print(f"\n# {a['phrase']}{'  (same)' if a['new']==b['new'] else ''}\n  orig: {b['old']}\n  v1: {a['new']}\n  v2: {b['new']}  [{b['tries']} tries] {b['bad'] or ''}")
+    print(f"\n# {a['phrase']}{'  (same)' if a['new']==b['new'] else ''}\n  orig: {b['old']}\n  v2: {a['new']}\n  v3: {b['new']}  [{b['tries']} tries] {b['bad'] or ''}")
     for g,p in b["rejected"]: print("     rejected:",g,p)
 v=res["gemma4:26b"]; print("avg s",round(sum(x["sec"] for x in v)/30,1),"avg words",sum(len(x["new"].split()) for x in v)/30)

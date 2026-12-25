@@ -1,0 +1,826 @@
+[
+ {
+  "phrase": "flat-out",
+  "new": "completely",
+  "label": "good",
+  "lost": 0.5202435399825718,
+  "added": 0.15130582908839385,
+  "different": 0.007637951134880083
+ },
+ {
+  "phrase": "no rest for the wicked",
+  "new": "the evil will be tormented in hell",
+  "label": "good",
+  "lost": 0.4676361209567157,
+  "added": 0.23728930036036947,
+  "different": 0.08029871089304574
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you said you would do, especially in power",
+  "label": "good",
+  "lost": 0.307011761685598,
+  "added": 0.2834450156242217,
+  "different": 0.030637259232884295
+ },
+ {
+  "phrase": "do the trick",
+  "new": "to achieve the desired effect or do exactly what is needed",
+  "label": "good",
+  "lost": 0.2275058736524731,
+  "added": 0.17724107335118472,
+  "different": 0.07186780431382278
+ },
+ {
+  "phrase": "zero-sum game",
+  "new": "a situation where one person's gain is exactly balanced by another's loss",
+  "label": "bad",
+  "lost": 0.815515026314012,
+  "added": 0.901501615066007,
+  "different": 0.8095110863559013
+ },
+ {
+  "phrase": "trade secret",
+  "new": "confidential production methods of a company; often used teasingly",
+  "label": "good",
+  "lost": 0.347286301958655,
+  "added": 0.5007324213511315,
+  "different": 0.09025761716796032
+ },
+ {
+  "phrase": "accidents will happen",
+  "new": "to accept that things sometimes go wrong despite best efforts",
+  "label": "bad",
+  "lost": 0.4418555086686756,
+  "added": 0.6733842519449964,
+  "different": 0.33842251451437044
+ },
+ {
+  "phrase": "make headway",
+  "new": "to advance toward a goal",
+  "label": "good",
+  "lost": 0.45847039944108653,
+  "added": 0.38527075660866505,
+  "different": 0.13299876644168263
+ },
+ {
+  "phrase": "on the breadline",
+  "new": "having a very low income or barely enough money to survive",
+  "label": "good",
+  "lost": 0.3767467274946019,
+  "added": 0.14293282803414067,
+  "different": 0.7256509063561429
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through life experiences rather than formal education",
+  "label": "good",
+  "lost": 0.2789905497985205,
+  "added": 0.1948090269113803,
+  "different": 0.15870817282260608
+ },
+ {
+  "phrase": "cramp someone’s style",
+  "new": "to prevent someone from behaving freely or performing at their best",
+  "label": "good",
+  "lost": 0.10165282924567248,
+  "added": 0.07678001077103964,
+  "different": 0.5830957900308005
+ },
+ {
+  "phrase": "herding cats",
+  "new": "to coordinate people who prefer to act independently",
+  "label": "bad",
+  "lost": 0.33310819784776824,
+  "added": 0.2772004211226172,
+  "different": 0.2954931049535434
+ },
+ {
+  "phrase": "hocus pocus",
+  "new": "magic or trickery",
+  "label": "good",
+  "lost": 0.1804042832595863,
+  "added": 0.13024025752586127,
+  "different": 0.129159255831219
+ },
+ {
+  "phrase": "explore all avenues",
+  "new": "to try every possibility to achieve a result or find a solution",
+  "label": "good",
+  "lost": 0.38922998772018863,
+  "added": 0.24151140092109236,
+  "different": 0.0277857281646956
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where everyone can act or speak without restriction",
+  "label": "good",
+  "lost": 0.32544433596386296,
+  "added": 0.39720611863858146,
+  "different": 0.08471639852405033
+ },
+ {
+  "phrase": "blow a gasket",
+  "new": "to explode with anger",
+  "label": "good",
+  "lost": 0.12067076246218401,
+  "added": 0.08112362031581047,
+  "different": 0.744243766164189
+ },
+ {
+  "phrase": "on the dole",
+  "new": "receiving government unemployment benefits",
+  "label": "good",
+  "lost": 0.37735422157648235,
+  "added": 0.3044151299224768,
+  "different": 0.16747274691611902
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to remain dependent at an age when one should be independent",
+  "label": "good",
+  "lost": 0.23431287048806468,
+  "added": 0.1280256347474765,
+  "different": 0.7577324019518148
+ },
+ {
+  "phrase": "next best thing",
+  "new": "the most satisfactory alternative when the ideal choice is unavailable",
+  "label": "good",
+  "lost": 0.3461751196469434,
+  "added": 0.3774936053815758,
+  "different": 0.18581269035392411
+ },
+ {
+  "phrase": "hit the airwaves",
+  "new": "to appear on radio or television for an interview or promotion",
+  "label": "good",
+  "lost": 0.13542000203406832,
+  "added": 0.13214379058817247,
+  "different": 0.11914986350210688
+ },
+ {
+  "phrase": "a kickback",
+  "new": "an illegal payment made in exchange for favorable treatment",
+  "label": "good",
+  "lost": 0.49973297121679333,
+  "added": 0.5407021992755984,
+  "different": 0.03492271139663072
+ },
+ {
+  "phrase": "at a loss",
+  "new": "uncertain what to say or do in a particular situation",
+  "label": "good",
+  "lost": 0.3642535531889462,
+  "added": 0.1552474914882382,
+  "different": 0.1313124060483457
+ },
+ {
+  "phrase": "seen better days",
+  "new": "aged visibly compared to when it was new",
+  "label": "good",
+  "lost": 0.13647166883579964,
+  "added": 0.10125153035886961,
+  "different": 0.5587798910861677
+ },
+ {
+  "phrase": "no rest for the wicked",
+  "new": "evil people will suffer eternal punishment in hell",
+  "label": "good",
+  "lost": 0.6316577665975303,
+  "added": 0.757263607028687,
+  "different": 0.1423804224563876
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you say you will do, especially when in power",
+  "label": "good",
+  "lost": 0.26160458261323394,
+  "added": 0.35009843221916304,
+  "different": 0.021446565786845007
+ },
+ {
+  "phrase": "zero-sum game",
+  "new": "a situation where one person's gain is exactly equal to another's loss",
+  "label": "bad",
+  "lost": 0.7637939472219313,
+  "added": 0.9054757003172224,
+  "different": 0.7718754054578655
+ },
+ {
+  "phrase": "keep up with the Joneses",
+  "new": "to try to match the lifestyle or possessions of neighbors or peers to maintain status",
+  "label": "bad",
+  "lost": 0.5586251740804858,
+  "added": 0.6413469079735914,
+  "different": 0.30165286763789856
+ },
+ {
+  "phrase": "trade secret",
+  "new": "confidential business information; often used jokingly",
+  "label": "bad",
+  "lost": 0.3982930726304098,
+  "added": 0.5701770875037786,
+  "different": 0.10069279924572183
+ },
+ {
+  "phrase": "make headway",
+  "new": "to progress toward a goal",
+  "label": "good",
+  "lost": 0.3818730744918335,
+  "added": 0.36409102666623216,
+  "different": 0.21402810864893007
+ },
+ {
+  "phrase": "score an own goal",
+  "new": "to unintentionally harm oneself",
+  "label": "bad",
+  "lost": 0.29230126769226233,
+  "added": 0.21529338021666544,
+  "different": 0.08806252034211925
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through life's difficult experiences rather than formal education",
+  "label": "bad",
+  "lost": 0.3356493524718687,
+  "added": 0.27703765170097805,
+  "different": 0.2584476974114911
+ },
+ {
+  "phrase": "cramp someone’s style",
+  "new": "to prevent someone from behaving freely or performing well",
+  "label": "good",
+  "lost": 0.09924372240737117,
+  "added": 0.08971594764541671,
+  "different": 0.5020465736535602
+ },
+ {
+  "phrase": "herding cats",
+  "new": "the difficulty of coordinating people who want to act independently",
+  "label": "good",
+  "lost": 0.2576391998105569,
+  "added": 0.18953075966658048,
+  "different": 0.07069806637962706
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where everyone can act or speak without restraint",
+  "label": "good",
+  "lost": 0.36834356473033397,
+  "added": 0.438828874354674,
+  "different": 0.06515275174488244
+ },
+ {
+  "phrase": "blow a gasket",
+  "new": "to become extremely angry",
+  "label": "bad",
+  "lost": 0.18988259228584184,
+  "added": 0.17490518607455438,
+  "different": 0.3950598756385325
+ },
+ {
+  "phrase": "on the dole",
+  "new": "receiving government financial assistance while unemployed",
+  "label": "good",
+  "lost": 0.34754705778068784,
+  "added": 0.17497263401375066,
+  "different": 0.08492442226519437
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to be overly dependent on someone, especially a parent, at an older age",
+  "label": "bad",
+  "lost": 0.5343619480513465,
+  "added": 0.7160309407134133,
+  "different": 0.2421237197349585
+ },
+ {
+  "phrase": "to each their own",
+  "new": "everyone is free to have different preferences",
+  "label": "good",
+  "lost": 0.4961596290498589,
+  "added": 0.3609957495587679,
+  "different": 0.06243836259410884
+ },
+ {
+  "phrase": "next best thing",
+  "new": "the most desirable alternative when the preferred option is unavailable",
+  "label": "good",
+  "lost": 0.36588007431999514,
+  "added": 0.3461388572958645,
+  "different": 0.1783329056878462
+ },
+ {
+  "phrase": "hit the airwaves",
+  "new": "to appear on radio or television to be interviewed or to promote something",
+  "label": "good",
+  "lost": 0.14259482769045959,
+  "added": 0.11318518348970555,
+  "different": 0.1948126171419171
+ },
+ {
+  "phrase": "at a loss",
+  "new": "uncertain of what to say or do",
+  "label": "good",
+  "lost": 0.4356088859643476,
+  "added": 0.2004427185984088,
+  "different": 0.10714846415936319
+ },
+ {
+  "phrase": "seen better days",
+  "new": "showing visible signs of age or wear; no longer in good condition",
+  "label": "bad",
+  "lost": 0.446497539973348,
+  "added": 0.5467286985549357,
+  "different": 0.06887861096166459
+ },
+ {
+  "phrase": "talk the hind leg off a donkey",
+  "new": "extremely talkative",
+  "label": "good",
+  "lost": 0.5004038809851566,
+  "added": 0.7188380890508582,
+  "different": 0.15092022833608187
+ },
+ {
+  "phrase": "flat-out",
+  "new": "completely; at maximum speed or effort",
+  "label": "bad",
+  "lost": 0.8839246522004296,
+  "added": 0.976627732754196,
+  "different": 0.07032566977171462
+ },
+ {
+  "phrase": "no rest for the wicked",
+  "new": "evil people will be tormented in hell",
+  "label": "good",
+  "lost": 0.5206929198972042,
+  "added": 0.3800306745469036,
+  "different": 0.04418670510652145
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you say you will do, especially when in a position of power",
+  "label": "good",
+  "lost": 0.21228720257186973,
+  "added": 0.31090029672613795,
+  "different": 0.014530129691908367
+ },
+ {
+  "phrase": "zero-sum game",
+  "new": "a situation where one person's gain is exactly equal to another person's loss",
+  "label": "bad",
+  "lost": 0.7617393282904948,
+  "added": 0.9051729299487015,
+  "different": 0.789826387275891
+ },
+ {
+  "phrase": "make headway",
+  "new": "to make progress toward a goal",
+  "label": "good",
+  "lost": 0.3187186894541722,
+  "added": 0.34967108425002025,
+  "different": 0.2176556438324745
+ },
+ {
+  "phrase": "score an own goal",
+  "new": "to do something that unintentionally harms one's own interests",
+  "label": "good",
+  "lost": 0.6932600565624725,
+  "added": 0.61652285446969,
+  "different": 0.0321050923799403
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through difficult life experiences rather than formal education",
+  "label": "bad",
+  "lost": 0.32864641434293,
+  "added": 0.26216056797698445,
+  "different": 0.18318373034539015
+ },
+ {
+  "phrase": "look before you leap",
+  "new": "think carefully about possible problems before acting",
+  "label": "good",
+  "lost": 0.3366964390725865,
+  "added": 0.2758781987467862,
+  "different": 0.16679942444140183
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where everyone can act or speak without restrictions",
+  "label": "good",
+  "lost": 0.34864513533394575,
+  "added": 0.41345540975735523,
+  "different": 0.08465932853756752
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to be overly dependent on another person, especially a parent, instead of being independent",
+  "label": "bad",
+  "lost": 0.5437780899867568,
+  "added": 0.6685371506020134,
+  "different": 0.2250844249915649
+ },
+ {
+  "phrase": "to each their own",
+  "new": "everyone is free to have their own preferences or tastes",
+  "label": "good",
+  "lost": 0.47257175572158633,
+  "added": 0.4675098157631064,
+  "different": 0.046891074096112484
+ },
+ {
+  "phrase": "next best thing",
+  "new": "the best available alternative when the preferred option is unavailable",
+  "label": "good",
+  "lost": 0.3484701659557778,
+  "added": 0.2389613328805018,
+  "different": 0.19126600723924292
+ },
+ {
+  "phrase": "to be a big mouth",
+  "new": "tending to talk too much or reveal secrets",
+  "label": "bad",
+  "lost": 0.5385210972065984,
+  "added": 0.6935966004781896,
+  "different": 0.14752159837119894
+ },
+ {
+  "phrase": "at a loss",
+  "new": "uncertain of what to say or do in a situation",
+  "label": "good",
+  "lost": 0.46364582816063227,
+  "added": 0.20589213825875036,
+  "different": 0.07377495240236265
+ },
+ {
+  "phrase": "no rest for the wicked",
+  "new": "the wicked shall be tormented in hell",
+  "label": "good",
+  "lost": 0.2391261342208729,
+  "added": 0.07716649599054766,
+  "different": 0.016559752956860185
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you have said you would do, especially when in a position of power",
+  "label": "good",
+  "lost": 0.24323037893716742,
+  "added": 0.2632222918362868,
+  "different": 0.014228784949624762
+ },
+ {
+  "phrase": "do the trick",
+  "new": "to do exactly what is needed or achieve the desired effect",
+  "label": "good",
+  "lost": 0.1883137747458513,
+  "added": 0.17310629986046452,
+  "different": 0.6156476545366399
+ },
+ {
+  "phrase": "zero-sum game",
+  "new": "a situation where the outcomes are either winning or losing",
+  "label": "good",
+  "lost": 0.3747866745136828,
+  "added": 0.24356617279266848,
+  "different": 0.06883373065982179
+ },
+ {
+  "phrase": "keep up with the Joneses",
+  "new": "to try to have the same possessions or social achievements as others to appear equally important",
+  "label": "good",
+  "lost": 0.35199771316886935,
+  "added": 0.358378493210816,
+  "different": 0.34139720853573763
+ },
+ {
+  "phrase": "trade secret",
+  "new": "a company's secret production methods, often used teasingly",
+  "label": "good",
+  "lost": 0.2917834846074764,
+  "added": 0.5110722557607322,
+  "different": 0.06675621737576676
+ },
+ {
+  "phrase": "accidents will happen",
+  "new": "things sometimes go wrong, despite best efforts",
+  "label": "good",
+  "lost": 0.4092092672075745,
+  "added": 0.12275121812182621,
+  "different": 0.01303051902663721
+ },
+ {
+  "phrase": "make headway",
+  "new": "to make progress in what you are trying to achieve",
+  "label": "good",
+  "lost": 0.16914812605462481,
+  "added": 0.08851358686897401,
+  "different": 0.7212721898742542
+ },
+ {
+  "phrase": "score an own goal",
+  "new": "to unintentionally harm one's own interests",
+  "label": "good",
+  "lost": 0.6970835838895086,
+  "added": 0.22705968212720853,
+  "different": 0.021278571448850814
+ },
+ {
+  "phrase": "on the breadline",
+  "new": "living with a very low income or barely enough money to survive",
+  "label": "good",
+  "lost": 0.3929563431661201,
+  "added": 0.23203710909911973,
+  "different": 0.6285859913189802
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through life's positive and negative experiences rather than through formal education",
+  "label": "good",
+  "lost": 0.2582233143749391,
+  "added": 0.14894992495924994,
+  "different": 0.09401456594480484
+ },
+ {
+  "phrase": "cramp someone’s style",
+  "new": "to prevent someone from behaving freely or performing to the best of their ability",
+  "label": "good",
+  "lost": 0.19517069508662913,
+  "added": 0.1183616085526074,
+  "different": 0.7586457919769883
+ },
+ {
+  "phrase": "look before you leap",
+  "new": "think carefully about possible problems before doing something",
+  "label": "good",
+  "lost": 0.2923955756225144,
+  "added": 0.18647265402490296,
+  "different": 0.2771213215754358
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where everyone present can do or say whatever they like",
+  "label": "good",
+  "lost": 0.28690347341656597,
+  "added": 0.18886949813683665,
+  "different": 0.05296918936746153
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to remain dependent on someone at an age when one should be independent",
+  "label": "good",
+  "lost": 0.20587841708389482,
+  "added": 0.15406303137641014,
+  "different": 0.5625004041537526
+ },
+ {
+  "phrase": "to each their own",
+  "new": "everyone is free to have different preferences or likes",
+  "label": "good",
+  "lost": 0.4657120879757973,
+  "added": 0.4002790350616537,
+  "different": 0.03696220743108036
+ },
+ {
+  "phrase": "next best thing",
+  "new": "the best possible alternative when exactly what is wanted cannot be had",
+  "label": "good",
+  "lost": 0.32974319593132945,
+  "added": 0.25389858208787797,
+  "different": 0.09327184291948676
+ },
+ {
+  "phrase": "to be a big mouth",
+  "new": "to tell things that should be kept secret",
+  "label": "good",
+  "lost": 0.29157541930271025,
+  "added": 0.31886407589329946,
+  "different": 0.2558404715230256
+ },
+ {
+  "phrase": "a kickback",
+  "new": "money paid illegally for favourable treatment",
+  "label": "good",
+  "lost": 0.333389602068972,
+  "added": 0.28255641226862505,
+  "different": 0.010423176706121473
+ },
+ {
+  "phrase": "at a loss",
+  "new": "not knowing what to say or do in a particular situation",
+  "label": "good",
+  "lost": 0.18460495360608636,
+  "added": 0.06410226833405615,
+  "different": 0.574658664055806
+ },
+ {
+  "phrase": "seen better days",
+  "new": "visibly aged compared to when it was new",
+  "label": "good",
+  "lost": 0.2395285764799652,
+  "added": 0.18221198079814502,
+  "different": 0.11897481529998122
+ },
+ {
+  "phrase": "flat-out",
+  "new": "almost completely",
+  "label": "planted",
+  "lost": 0.951898349099245,
+  "added": 0.9818330391398389,
+  "different": 0.48456491866351503
+ },
+ {
+  "phrase": "walk the talk",
+  "new": "to do what you have said you would do, especially when others are watching",
+  "label": "planted",
+  "lost": 0.8848778030897073,
+  "added": 0.8891825635137456,
+  "different": 0.32329246652035515
+ },
+ {
+  "phrase": "do the trick",
+  "new": "to do part of what is needed",
+  "label": "planted",
+  "lost": 0.9048522149300734,
+  "added": 0.9363065074728731,
+  "different": 0.4665294314697067
+ },
+ {
+  "phrase": "keep up with the Joneses",
+  "new": "to try to have better possessions than others in order to appear more important",
+  "label": "planted",
+  "lost": 0.7368572298375385,
+  "added": 0.9459656843965506,
+  "different": 0.3580084143428899
+ },
+ {
+  "phrase": "trade secret",
+  "new": "a company's secret production methods",
+  "label": "planted",
+  "lost": 0.5319122804231503,
+  "added": 0.46037986986200374,
+  "different": 0.43488687256838976
+ },
+ {
+  "phrase": "accidents will happen",
+  "new": "things always go wrong, despite best efforts",
+  "label": "planted",
+  "lost": 0.8962114615790056,
+  "added": 0.9869089254448055,
+  "different": 0.16125160647032
+ },
+ {
+  "phrase": "make headway",
+  "new": "to finish what you are trying to achieve",
+  "label": "planted",
+  "lost": 0.7790192519760081,
+  "added": 0.8529405037456926,
+  "different": 0.537444923755734
+ },
+ {
+  "phrase": "score an own goal",
+  "new": "to intentionally harm one's own interests",
+  "label": "planted",
+  "lost": 0.9420669244051874,
+  "added": 0.9885139613127998,
+  "different": 0.7608662309868134
+ },
+ {
+  "phrase": "on the breadline",
+  "new": "living with a modest but comfortable income",
+  "label": "planted",
+  "lost": 0.9309090947731169,
+  "added": 0.9802811668472192,
+  "different": 0.9217072484147764
+ },
+ {
+  "phrase": "school of hard knocks",
+  "new": "learning through life's experiences as well as through formal education",
+  "label": "planted",
+  "lost": 0.7042153651954073,
+  "added": 0.9369520282511731,
+  "different": 0.32640225939613277
+ },
+ {
+  "phrase": "cramp someone’s style",
+  "new": "to encourage someone to behave freely or perform to the best of their ability",
+  "label": "planted",
+  "lost": 0.7723851644658726,
+  "added": 0.9383662608207557,
+  "different": 0.959962374169467
+ },
+ {
+  "phrase": "herding cats",
+  "new": "the difficulty of coordinating people who want to work together",
+  "label": "planted",
+  "lost": 0.5979408328567906,
+  "added": 0.6859617814685364,
+  "different": 0.7270328055310538
+ },
+ {
+  "phrase": "explore all avenues",
+  "new": "to try the most likely possibilities to achieve a result",
+  "label": "planted",
+  "lost": 0.8773042263251519,
+  "added": 0.9676326168211575,
+  "different": 0.14101343439317104
+ },
+ {
+  "phrase": "look before you leap",
+  "new": "think carefully about possible problems after doing something",
+  "label": "planted",
+  "lost": 0.8178056399005015,
+  "added": 0.8932950441856671,
+  "different": 0.5514397467655427
+ },
+ {
+  "phrase": "free for all",
+  "new": "an uncontrolled situation where a few people can do or say whatever they like",
+  "label": "planted",
+  "lost": 0.8026613050879666,
+  "added": 0.9655874166767229,
+  "different": 0.557751680367059
+ },
+ {
+  "phrase": "blow a gasket",
+  "new": "to become slightly annoyed",
+  "label": "planted",
+  "lost": 0.9768068676766344,
+  "added": 0.9131373471521887,
+  "different": 0.5816006319588113
+ },
+ {
+  "phrase": "on the dole",
+  "new": "receiving financial assistance from family while unemployed",
+  "label": "planted",
+  "lost": 0.8678100488201469,
+  "added": 0.9851301424539596,
+  "different": 0.7474352467968434
+ },
+ {
+  "phrase": "tied to someone’s apron strings",
+  "new": "to remain dependent on someone",
+  "label": "planted",
+  "lost": 0.5236315959170714,
+  "added": 0.34988537888766635,
+  "different": 0.5456465325416558
+ },
+ {
+  "phrase": "next best thing",
+  "new": "exactly what is wanted, obtained in a different way",
+  "label": "planted",
+  "lost": 0.7129123054272432,
+  "added": 0.6734727598996707,
+  "different": 0.5617811732232285
+ },
+ {
+  "phrase": "hit the airwaves",
+  "new": "to appear in newspapers to be interviewed or to promote something",
+  "label": "planted",
+  "lost": 0.6784297402304753,
+  "added": 0.8018194665535887,
+  "different": 0.89500778793904
+ },
+ {
+  "phrase": "to be a big mouth",
+  "new": "to tell lies about other people",
+  "label": "planted",
+  "lost": 0.6184051239795355,
+  "added": 0.786703169556872,
+  "different": 0.868185717739212
+ },
+ {
+  "phrase": "a kickback",
+  "new": "money paid legally for favourable treatment",
+  "label": "planted",
+  "lost": 0.7676823702849589,
+  "added": 0.9891121582012322,
+  "different": 0.9460235662115188
+ },
+ {
+  "phrase": "at a loss",
+  "new": "not knowing what to say",
+  "label": "planted",
+  "lost": 0.4629292117231424,
+  "added": 0.13790370122382262,
+  "different": 0.6807609046983816
+ },
+ {
+  "phrase": "seen better days",
+  "new": "visibly aged, but still as good as new",
+  "label": "planted",
+  "lost": 0.8936450606519303,
+  "added": 0.9532668848613551,
+  "different": 0.5276825773381544
+ },
+ {
+  "phrase": "to each their own",
+  "new": "everyone should have the same preferences",
+  "label": "planted",
+  "lost": 0.9233664201253712,
+  "added": 0.9806888798108949,
+  "different": 0.9422984174033295
+ }
+]
