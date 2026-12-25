@@ -4,7 +4,8 @@
 Gemma writes, code checks the form, and a decision model checks the meaning; rejected glosses are
 rewritten up to twice. Definitions that are already good are left alone. Saves data/glosses.json
 ({note_id: {phrase, definition, status, gloss}}) as it goes; rerun to resume. Statuses: draft
-(not checked yet), pass, keep (original is fine), fail (no good gloss, the card keeps its definition).
+(not checked yet), pass, keep (original is fine), fail (no good gloss, the card keeps its definition),
+manual (written by hand after a fail).
 Env: OLLAMA_URL (default http://192.168.0.31:11434).
 """
 import argparse

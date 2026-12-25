@@ -17,7 +17,8 @@ other devices first, then choose Upload.
 
 - **`Definition` is never changed.** The gloss goes into a new `Gloss` field, and the card falls back to
   `Definition` when `Gloss` is empty.
-- **No manual review.** A gloss that still fails after two rewrites is dropped, not shown.
+- **No manual review of passes.** A gloss that still fails after two rewrites is dropped, not shown. The full run
+  failed 59 of 3,680; Claude wrote those by hand (status `manual`).
 - **Good definitions are left alone:** no preamble, no repeated idiom, 25 words at most. This protects hand-written ones.
 - **Style: clear and short.** Tighten a clear definition; explain a vague one using the example and the
   idiom's usual meaning. 16 words at most, never pad with near-synonyms.
