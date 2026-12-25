@@ -55,7 +55,7 @@ STOP=set("own time day life way thing things people person make take good better
 stem=lambda x:re.sub(r"(?<=...)('s|ing|ed|es|s|e)$","",x)
 words=lambda s:re.findall(r"[a-z][a-z']*",s.lower().replace("’","'"))
 LEAD=re.compile(r"(this|the|an?) (\w+ )?(idiom|expression|phrase|saying|term)\b|(this|it) (means|refers to)\b|(means|refers to|used (to|when|for))\b|(a|this is an?) (\w+ )?way of\b|to (say|describe)\b.*\b(that|as)\b|definition:|(if|when)\b",re.I)
-def problems(p,g):
+def problems(p,g,limit=20):
     r=[]
     if not g: return ["it is empty"]
     if LEAD.match(g): r.append("it opens with a lead-in instead of the meaning")
@@ -63,36 +63,37 @@ def problems(p,g):
     key={stem(x) for x in words(p) if x not in STOP and len(x)>2}
     rep={stem(x) for x in words(g)}&key
     if rep and (len(rep)>1 or len(key)==1): r.append("it repeats idiom words: "+", ".join(sorted(x for x in set(words(g)) if stem(x) in rep)))
-    if len(g.split())>20: r.append(f"it has {len(g.split())} words, the limit is 20")
+    if len(g.split())>limit: r.append(f"it has {len(g.split())} words, the limit is {limit}")
     if "\n" in g: r.append("it has more than one line")
     return r
 def call(path,body):
     q=urllib.request.Request(URL+path,json.dumps(body).encode(),{"Content-Type":"application/json"})
     return json.load(urllib.request.urlopen(q,timeout=600))
-d=json.load(open("../idioms.json"))
-hard=["trade secret","walk the talk","do the trick","make headway","keep up with the Joneses","zero-sum game","flat-out","no rest for the wicked","accidents will happen","walk the plank"]
-S=[i for i in d if i["phrase"].strip().lower() in {h.lower() for h in hard}][:10]
-random.seed(7); S+=random.sample([i for i in d if i not in S],30-len(S))
-res={}
-for m in ["gemma4:26b"]:
-    res[m]=[]
-    call("/api/generate",{"model":m})  # load first so timing excludes it
-    for i in S:
-        old=re.sub(r"<[^>]+>"," ",i["definition"]).strip()
-        msgs=[{"role":"system","content":SYSTEM},{"role":"user","content":f"Idiom: {i['phrase']}\nCurrent: {old}\nDefinition:"}]
-        t=time.time()
-        rej=[]
-        for n in range(3):
-            g=call("/api/chat",{"model":m,"stream":False,"think":False,"options":{"temperature":0},"messages":msgs})["message"]["content"].strip().strip("\"“”").rstrip(".")
-            bad=problems(i["phrase"],g)
-            if not bad: break
-            rej.append((g,bad)); msgs+=[{"role":"assistant","content":g},{"role":"user","content":"Rejected: "+"; ".join(bad)+". Write a corrected definition only."}]
-        res[m].append(dict(phrase=i["phrase"],old=old,new=g,tries=n+1,bad=bad,rejected=rej,sec=round(time.time()-t,1)))
-        json.dump(res,open(OUT,"w"),ensure_ascii=False,indent=1)
-    call("/api/generate",{"model":m,"keep_alive":0})
-old1=json.load(open("data/trial2.json"))["gemma4:26b"]
-for a,b in zip(old1,res["gemma4:26b"]):
-    assert a["phrase"]==b["phrase"]
-    print(f"\n# {a['phrase']}{'  (same)' if a['new']==b['new'] else ''}\n  orig: {b['old']}\n  v2: {a['new']}\n  v3: {b['new']}  [{b['tries']} tries] {b['bad'] or ''}")
-    for g,p in b["rejected"]: print("     rejected:",g,p)
-v=res["gemma4:26b"]; print("avg s",round(sum(x["sec"] for x in v)/30,1),"avg words",sum(len(x["new"].split()) for x in v)/30)
+if __name__=="__main__":
+    d=json.load(open("../idioms.json"))
+    hard=["trade secret","walk the talk","do the trick","make headway","keep up with the Joneses","zero-sum game","flat-out","no rest for the wicked","accidents will happen","walk the plank"]
+    S=[i for i in d if i["phrase"].strip().lower() in {h.lower() for h in hard}][:10]
+    random.seed(7); S+=random.sample([i for i in d if i not in S],30-len(S))
+    res={}
+    for m in ["gemma4:26b"]:
+        res[m]=[]
+        call("/api/generate",{"model":m})  # load first so timing excludes it
+        for i in S:
+            old=re.sub(r"<[^>]+>"," ",i["definition"]).strip()
+            msgs=[{"role":"system","content":SYSTEM},{"role":"user","content":f"Idiom: {i['phrase']}\nCurrent: {old}\nDefinition:"}]
+            t=time.time()
+            rej=[]
+            for n in range(3):
+                g=call("/api/chat",{"model":m,"stream":False,"think":False,"options":{"temperature":0},"messages":msgs})["message"]["content"].strip().strip("\"“”").rstrip(".")
+                bad=problems(i["phrase"],g)
+                if not bad: break
+                rej.append((g,bad)); msgs+=[{"role":"assistant","content":g},{"role":"user","content":"Rejected: "+"; ".join(bad)+". Write a corrected definition only."}]
+            res[m].append(dict(phrase=i["phrase"],old=old,new=g,tries=n+1,bad=bad,rejected=rej,sec=round(time.time()-t,1)))
+            json.dump(res,open(OUT,"w"),ensure_ascii=False,indent=1)
+        call("/api/generate",{"model":m,"keep_alive":0})
+    old1=json.load(open("data/trial2.json"))["gemma4:26b"]
+    for a,b in zip(old1,res["gemma4:26b"]):
+        assert a["phrase"]==b["phrase"]
+        print(f"\n# {a['phrase']}{'  (same)' if a['new']==b['new'] else ''}\n  orig: {b['old']}\n  v2: {a['new']}\n  v3: {b['new']}  [{b['tries']} tries] {b['bad'] or ''}")
+        for g,p in b["rejected"]: print("     rejected:",g,p)
+    v=res["gemma4:26b"]; print("avg s",round(sum(x["sec"] for x in v)/30,1),"avg words",sum(len(x["new"].split()) for x in v)/30)
