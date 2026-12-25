@@ -33,6 +33,7 @@ Styles, judged by reading 40 idioms (`styles_trial.py`):
 | Clearer: explains more | 12.1 | 11 |
 | **Clearer and shorter** | **6.9** | **5** |
 
+- **Final check on 100 unseen idioms:** 96 rewritten, 4 left alone, none failed; about 7 had small flaws and none was badly wrong.
 - **Writer:** `gemma4:26b` was about as good as `gemma4:31b` and four times faster.
 - **Checker, "is this wrong?"** (`check_styles.py`): `nimble` and `clef` each caught 25 of 25 planted errors and rejected
   2 of 40 glosses, but `nimble` was five times faster. The planted errors were fairly obvious, so small slips get through.
